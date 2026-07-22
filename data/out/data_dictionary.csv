@@ -1,0 +1,91 @@
+table_name,column_name,data_class,applicable_regimes,approved_ai_use
+customers,customer_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+customers,legacy_customer_id,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,name,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,date_of_birth,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,age,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,gender,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,marital_status,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,number_of_dependents,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,annual_income,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,occupation,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,nationality,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,residency,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,national_id_type,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,national_id,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,email,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,mobile,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,residential_address,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+customers,health_status,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+customers,smoking_status,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+customers,medical_conditions,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+customers,last_medical_exam_date,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+customers,data_residency_region,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+customers,marketing_consent,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+customers,sensitive_data_consent,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+customers,pics_version,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+customers,customer_since,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+agents,agent_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+agents,full_name,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+agents,email,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+agents,branch,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+agents,ia_license_no,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+agents,hire_date,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+agents,employment_status,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+agents,resignation_date,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+agents,designation,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+agents,sales_channel_focus,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+agents,source_zone,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+agents,last_month_bonus,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+agents,last_month_calls,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+policies,policy_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+policies,customer_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+policies,agent_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+policies,product_code,public,n/a,1
+policies,policy_type,public,n/a,1
+policies,coverage_amount,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+policies,currency,public,n/a,1
+policies,annual_premium,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+policies,monthly_premium,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+policies,policy_start_date,public,n/a,1
+policies,status,public,n/a,1
+policies,sales_channel,public,n/a,1
+policies,underwriting_class,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+beneficiaries,beneficiary_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+beneficiaries,policy_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+beneficiaries,name,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+beneficiaries,relationship,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+beneficiaries,national_id_type,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+beneficiaries,national_id,personal,PDPO DPP1-6; GDPR Art.6; SG PDPA; TH PDPA s.24,0
+beneficiaries,allocation_pct,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+claims,claim_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+claims,policy_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+claims,claim_type,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+claims,diagnosis_code,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+claims,diagnosis_description,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+claims,claim_amount,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+claims,status,public,n/a,1
+claims,event_date,public,n/a,1
+claims,filed_date,public,n/a,1
+critical_illness_policies,ci_policy_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+critical_illness_policies,customer_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+critical_illness_policies,agent_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+critical_illness_policies,product_code,public,n/a,1
+critical_illness_policies,product_name,public,n/a,1
+critical_illness_policies,issue_age,public,n/a,1
+critical_illness_policies,sum_insured,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+critical_illness_policies,currency,public,n/a,1
+critical_illness_policies,premium_payment_term,public,n/a,1
+critical_illness_policies,benefit_term,public,n/a,1
+critical_illness_policies,covered_critical_illnesses,public,n/a,1
+critical_illness_policies,covered_special_diseases,public,n/a,1
+critical_illness_policies,unknown_disease_benefit,public,n/a,1
+critical_illness_policies,enhanced_cover_option,public,n/a,1
+critical_illness_policies,conversion_option_exercised,public,n/a,1
+critical_illness_policies,medical_checkups_used,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+critical_illness_policies,second_medical_opinion_used,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+critical_illness_policies,diagnosis_code,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+critical_illness_policies,diagnosis_description,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+critical_illness_policies,policy_start_date,public,n/a,1
+critical_illness_policies,claim_date,public,n/a,1
+critical_illness_policies,status,public,n/a,1

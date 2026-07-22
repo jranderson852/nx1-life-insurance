@@ -1,0 +1,201 @@
+agent_id,full_name,email,branch,ia_license_no,hire_date,employment_status,resignation_date,designation,sales_channel_focus,source_zone,last_month_bonus,last_month_calls
+A0001,Mr Abdul Stokes,mr.abdul@nx1life.example,SG — Raffles Place,IA833170,2011-04-20,active,,VP,Online,West,4400,2
+A0002,Mr Marcus Gardner,mr.marcus@nx1life.example,HK — Sai Kung,IA299055,2011-05-03,active,,Manager,Agent,West,5268,10
+A0003,ราณี ดาวอร่าม,agent3@nx1life.example,TH — Bangkok Sathorn,IA305585,2014-03-25,active,,Manager,Agent,North,3610,7
+A0004,Bethan Hilton-Nash,bethan.hilton-nash@nx1life.example,HK — North,IA710433,2020-10-07,active,,Exe,Agent,West,2218,3
+A0005,Peter Bell,peter.bell@nx1life.example,HK — Islands,IA325936,2020-09-09,active,,Manager,Agent,West,3810,7
+A0006,ประวี ตันเผ่า,agent6@nx1life.example,TH — Bangkok Sathorn,IA115872,2023-10-17,active,,Manager,Agent,West,2909,4
+A0007,Mrs Lynda Cox,mrs.lynda@nx1life.example,HK — Wong Tai Sin,IA583583,2006-01-05,active,,Executive,Online,West,3493,3
+A0008,Christian Martin-Simpson,christian.martin-simpson@nx1life.example,HK — Kwun Tong,IA960077,2021-03-25,active,,AVP,Agent,North,4678,5
+A0009,เพ็ญพรรษา ถนัดเดินข่าว,agent9@nx1life.example,TH — Bangkok Sathorn,IA435838,2013-07-21,active,,Manager,Agent,West,5092,3
+A0010,Ms Lydia Black,ms.lydia@nx1life.example,SG — Tampines,IA265894,2011-02-25,active,,Manager,Agent,West,5399,3
+A0011,ภาสวุฒิ งามพิเชษฐ์,agent11@nx1life.example,TH — Bangkok Sathorn,IA372217,2008-07-31,active,,Executive,Online,West,4429,2
+A0012,วรรณนิสา เดชคุ้ม,agent12@nx1life.example,TH — Bangkok Asok,IA686363,2016-04-08,active,,Executive,Agent,West,2494,2
+A0013,Miss Victoria Robinson,miss.victoria@nx1life.example,HK — Tsuen Wan,IA593354,2007-09-03,active,,Senior Manager,Agent,West,3936,2
+A0014,พาดีล๊ะ นุตตาร,agent14@nx1life.example,TH — Bangkok Sathorn,IA391489,2007-01-25,active,,Executive,Agent,North,3524,1
+A0015,Glenn Armstrong-Singh,glenn.armstrong-singh@nx1life.example,HK — Wan Chai,IA588794,2014-01-21,active,,Manager,Agent,West,2483,9
+A0016,Dr Roy Akhtar,dr.roy@nx1life.example,HK — Kwai Tsing,IA749371,2016-01-20,active,,Executive,Agent,West,4432,5
+A0017,Dylan Holt,dylan.holt@nx1life.example,SG — Tampines,IA386575,2012-07-14,active,,Executive,Agent,West,4859,1
+A0018,Kate Duffy,kate.duffy@nx1life.example,SG — Tampines,IA362356,2013-03-18,active,,Executive,Agent,East,2515,0
+A0019,Jessica Adams-Ford,jessica.adams-ford@nx1life.example,HK — Tsuen Wan,IA245039,2017-06-24,active,,Senior Manager,Agent,North,5327,0
+A0020,Mr Charles Watson,mr.charles@nx1life.example,HK — Kowloon City,IA757456,2010-09-05,active,,Manager,Agent,West,5060,0
+A0021,Miss Shannon Harper,miss.shannon@nx1life.example,HK — Yau Tsim Mong,IA233864,2010-12-17,active,,VP,Agent,West,6925,9
+A0022,Diana Williams,diana.williams@nx1life.example,HK — Sham Shui Po,IA393147,2012-09-02,active,,Executive,Agent,West,1882,4
+A0023,Rachel Adams,rachel.adams@nx1life.example,HK — Sham Shui Po,IA944413,2025-03-23,active,,Manager,Agent,West,2954,9
+A0024,Alice Bradley-Saunders,alice.bradley-saunders@nx1life.example,HK — Southern,IA163597,2023-10-24,active,,Manager,Agent,North,3642,3
+A0025,Dr Ian Bennett,dr.ian@nx1life.example,HK — Sham Shui Po,IA849604,2006-09-12,active,,VP,Agent,North,7594,6
+A0026,Miss Marian Cooper,miss.marian@nx1life.example,HK — Sham Shui Po,IA264416,2021-09-30,active,,Executive,Agent,North,3284,3
+A0027,Glenn Hawkins-James,glenn.hawkins-james@nx1life.example,HK — Southern,IA984207,2008-04-15,active,,Manager,Online,West,5308,10
+A0028,Claire Wells,claire.wells@nx1life.example,HK — Yau Tsim Mong,IA158150,2014-07-05,active,,Manager,Agent,North,2582,3
+A0029,Lewis Nelson,lewis.nelson@nx1life.example,HK — Kwai Tsing,IA482635,2014-10-03,active,,Manager,Online,West,2151,8
+A0030,Ms Abbie Gibson,ms.abbie@nx1life.example,HK — Yau Tsim Mong,IA215288,2012-10-27,active,,Manager,Agent,North,6101,1
+A0031,Dr Paul Taylor,dr.paul@nx1life.example,HK — Sai Kung,IA612857,2016-10-29,active,,Executive,Agent,West,3388,1
+A0032,Lisa Stewart-Davis,lisa.stewart-davis@nx1life.example,HK — Yau Tsim Mong,IA837123,2011-06-07,active,,AVP,Third Party Partner,East,4600,2
+A0033,Callum Mistry,callum.mistry@nx1life.example,SG — Tampines,IA967728,2019-11-28,active,,Executive,Agent,West,3077,6
+A0034,Miss Ellie Hall,miss.ellie@nx1life.example,SG — Tampines,IA566545,2014-03-26,active,,Manager,Agent,West,3168,2
+A0035,Gordon Gough,gordon.gough@nx1life.example,SG — Raffles Place,IA134057,2022-09-19,active,,Senior Manager,Agent,West,3820,7
+A0036,Dr Samuel Pearson,dr.samuel@nx1life.example,HK — Wong Tai Sin,IA244929,2024-04-04,active,,Senior Manager,Agent,West,6207,4
+A0037,Ms Georgia Hamilton,ms.georgia@nx1life.example,HK — Sham Shui Po,IA399296,2006-05-15,active,,VP,Agent,West,3764,12
+A0038,Sandra Cooper,sandra.cooper@nx1life.example,HK — Kowloon City,IA623933,2015-01-31,active,,Manager,Agent,West,6334,1
+A0039,Lisa Wright,lisa.wright@nx1life.example,HK — North,IA492469,2013-09-10,active,,Manager,Third Party Partner,West,2026,0
+A0040,Dr Ian Booth,dr.ian@nx1life.example,HK — Tuen Mun,IA537340,2025-05-09,active,,AVP,Online,West,5634,3
+A0041,Mr Allan Powell,mr.allan@nx1life.example,HK — North,IA284764,2025-03-14,active,,Executive,Agent,West,2818,1
+A0042,Patrick Baldwin,patrick.baldwin@nx1life.example,HK — Central & Western,IA720511,2008-02-21,resigning,2026-08-05,Senior Manager,Third Party Partner,West,2598,13
+A0043,Mr Joshua Holmes,mr.joshua@nx1life.example,SG — Raffles Place,IA793321,2017-11-25,active,,Manager,Agent,West,4391,7
+A0044,Shirley Newton-Edwards,shirley.newton-edwards@nx1life.example,HK — Sai Kung,IA649527,2018-08-05,active,,Executive,Agent,North,2608,2
+A0045,วิชา นานายน,agent45@nx1life.example,TH — Bangkok Asok,IA589912,2013-04-10,active,,Senior Manager,Agent,North,7593,9
+A0046,ดวงจันทร์ เยาวธนโชค,agent46@nx1life.example,TH — Bangkok Asok,IA541030,2023-08-30,active,,Manager,Third Party Partner,West,3703,8
+A0047,Victor Williams,victor.williams@nx1life.example,HK — Wong Tai Sin,IA678598,2013-03-22,active,,Senior Manager,Agent,West,3951,8
+A0048,ผดุงชาติ ตวงทอง,agent48@nx1life.example,TH — Bangkok Sathorn,IA220214,2015-06-27,active,,Executive,Third Party Partner,North,3729,3
+A0049,Jasmine Ali,jasmine.ali@nx1life.example,HK — Wan Chai,IA578456,2021-05-15,active,,Manager,Online,West,2589,8
+A0050,Julie Lucas-Smith,julie.lucas-smith@nx1life.example,HK — Kwun Tong,IA287499,2008-07-05,active,,Executive,Third Party Partner,West,2930,8
+A0051,Mr Adam Stevenson,mr.adam@nx1life.example,HK — Central & Western,IA925151,2010-02-09,active,,AVP,Agent,West,3789,4
+A0052,Max Perry,max.perry@nx1life.example,HK — Islands,IA436766,2010-04-01,active,,Executive,Agent,West,3418,3
+A0053,Eleanor Taylor,eleanor.taylor@nx1life.example,HK — Sai Kung,IA580584,2008-10-26,active,,Executive,Agent,North,2687,2
+A0054,Catherine Begum,catherine.begum@nx1life.example,HK — Kowloon City,IA666671,2016-03-04,active,,Manager,Online,West,3984,1
+A0055,สุภาพร ดีตพันธุ์,agent55@nx1life.example,TH — Bangkok Asok,IA170441,2015-12-12,active,,VP,Agent,West,5276,16
+A0056,Mrs Gemma Joyce,mrs.gemma@nx1life.example,HK — Kwun Tong,IA373617,2018-05-23,active,,AVP,Agent,West,7394,1
+A0057,Georgina Lane,georgina.lane@nx1life.example,HK — Kowloon City,IA121749,2013-11-25,active,,Executive,Agent,North,3119,9
+A0058,พิไลพร ฉัตรอภิเที่ยงค่ำ,agent58@nx1life.example,TH — Bangkok Asok,IA616499,2007-12-22,active,,Executive,Agent,West,2136,0
+A0059,Dr Terry Holmes,dr.terry@nx1life.example,HK — Wong Tai Sin,IA354392,2016-07-27,active,,Manager,Agent,North,3213,7
+A0060,Kerry Randall,kerry.randall@nx1life.example,HK — Yau Tsim Mong,IA900469,2021-11-26,active,,Executive,Agent,West,2964,4
+A0061,Mr Brett Hall,mr.brett@nx1life.example,SG — Raffles Place,IA763735,2010-07-30,active,,Executive,Agent,West,4746,5
+A0062,Ms Alice Archer,ms.alice@nx1life.example,HK — Yuen Long,IA232992,2008-03-18,active,,Manager,Online,North,3422,3
+A0063,Dr Jenna Smith,dr.jenna@nx1life.example,HK — Kowloon City,IA957380,2016-12-23,active,,Senior Manager,Agent,North,6378,9
+A0064,Andrea Parkinson,andrea.parkinson@nx1life.example,HK — Southern,IA161709,2014-01-11,active,,Manager,Agent,West,2103,2
+A0065,Sian Moore,sian.moore@nx1life.example,HK — Tuen Mun,IA842736,2013-11-21,active,,Executive,Agent,West,3492,7
+A0066,Lorraine Richards,lorraine.richards@nx1life.example,HK — Sai Kung,IA287621,2020-03-20,active,,Executive,Agent,West,3125,3
+A0067,Duncan Begum,duncan.begum@nx1life.example,HK — Kwun Tong,IA751748,2024-09-03,active,,Manager,Agent,West,4973,0
+A0068,Duncan Griffiths-Morrison,duncan.griffiths-morrison@nx1life.example,HK — Tai Po,IA601999,2023-02-13,active,,Manager,Agent,North,2480,5
+A0069,Glen Dixon,glen.dixon@nx1life.example,HK — Tuen Mun,IA783069,2019-07-26,active,,Executive,Agent,West,3524,3
+A0070,Dr Brett Patel,dr.brett@nx1life.example,HK — Yau Tsim Mong,IA989821,2024-04-09,active,,Senior Manager,Agent,North,5650,8
+A0071,Sarah Walsh,sarah.walsh@nx1life.example,HK — Yuen Long,IA912610,2020-02-08,active,,Senior Manager,Agent,North,4067,0
+A0072,Dr Richard Ellis,dr.richard@nx1life.example,HK — Kwai Tsing,IA932331,2018-12-01,active,,Senior Manager,Agent,West,6093,8
+A0073,Bethan Wilson,bethan.wilson@nx1life.example,HK — Wan Chai,IA222641,2024-04-16,active,,Executive,Agent,West,1734,5
+A0074,Sian Wilson-Parkes,sian.wilson-parkes@nx1life.example,HK — Kowloon City,IA587442,2007-04-23,active,,Executive,Agent,West,4913,3
+A0075,Alex Williams-Richards,alex.williams-richards@nx1life.example,HK — Islands,IA604156,2018-08-02,active,,Executive,Third Party Partner,North,4499,3
+A0076,สุทธิพจน์ ศรีตะวัน,agent76@nx1life.example,TH — Bangkok Asok,IA741925,2008-07-26,active,,Senior Manager,Agent,West,2907,3
+A0077,Deborah Fitzgerald-Goodwin,deborah.fitzgerald-goodwin@nx1life.example,HK — Yuen Long,IA824471,2024-03-04,active,,Manager,Online,West,4716,8
+A0078,Julian Marsh,julian.marsh@nx1life.example,HK — Tuen Mun,IA943928,2012-05-23,terminated,,VP,Agent,West,5812,11
+A0079,ยูซุฟ ทันยุค,agent79@nx1life.example,TH — Bangkok Sathorn,IA293130,2007-07-08,active,,AVP,Agent,North,6750,11
+A0080,Jacqueline Rose,jacqueline.rose@nx1life.example,HK — Tai Po,IA369531,2021-01-09,active,,Manager,Online,North,4670,4
+A0081,Lindsey Richards,lindsey.richards@nx1life.example,HK — Kowloon City,IA739263,2006-02-17,active,,Manager,Agent,West,2299,0
+A0082,อัญชิษฐา ตะละภัฏ,agent82@nx1life.example,TH — Bangkok Asok,IA260505,2016-11-02,active,,Executive,Agent,West,2955,2
+A0083,อัครพนธ์ ศรีอุ่น,agent83@nx1life.example,TH — Bangkok Sathorn,IA644020,2019-06-01,active,,Manager,Online,North,3046,4
+A0084,Joyce Brennan-Smith,joyce.brennan-smith@nx1life.example,SG — Raffles Place,IA338515,2014-10-15,active,,Executive,Agent,West,2589,0
+A0085,Elliot Hill,elliot.hill@nx1life.example,HK — Central & Western,IA233964,2013-11-06,active,,Manager,Online,North,4795,4
+A0086,ประยุทธ์ ตรีครุธพันธุ์,agent86@nx1life.example,TH — Bangkok Sathorn,IA672355,2019-07-29,active,,AVP,Agent,West,3814,9
+A0087,Cameron Stewart,cameron.stewart@nx1life.example,HK — North,IA771073,2008-12-04,active,,AVP,Third Party Partner,West,4520,1
+A0088,Mohammad Ball,mohammad.ball@nx1life.example,HK — Eastern,IA937889,2014-09-18,active,,Executive,Agent,North,2102,0
+A0089,Dr Carole Hodgson,dr.carole@nx1life.example,HK — Tuen Mun,IA945951,2015-01-20,active,,Executive,Agent,North,4516,5
+A0090,Jasmine Brown-Stevenson,jasmine.brown-stevenson@nx1life.example,HK — Tai Po,IA527303,2018-02-05,active,,Manager,Agent,West,5267,1
+A0091,Miss Mandy Harrison,miss.mandy@nx1life.example,HK — Central & Western,IA805294,2016-12-13,active,,Executive,Online,North,3960,1
+A0092,Amy Hamilton,amy.hamilton@nx1life.example,HK — Central & Western,IA682803,2020-02-10,active,,AVP,Agent,West,6310,3
+A0093,Deborah Wilkins,deborah.wilkins@nx1life.example,HK — Tsuen Wan,IA188078,2017-04-30,active,,Manager,Third Party Partner,North,3092,0
+A0094,Mr Damian Jones,mr.damian@nx1life.example,HK — Central & Western,IA633446,2015-11-21,active,,Manager,Agent,East,3379,2
+A0095,Malcolm Sykes,malcolm.sykes@nx1life.example,HK — Eastern,IA184577,2010-07-22,active,,Executive,Agent,West,1785,0
+A0096,Liam White,liam.white@nx1life.example,HK — Wong Tai Sin,IA760713,2019-04-16,active,,Executive,Agent,West,1966,2
+A0097,Mr Patrick Gallagher,mr.patrick@nx1life.example,HK — Sham Shui Po,IA745317,2011-06-16,active,,Executive,Agent,North,2072,2
+A0098,จักรพันธ์ ชำนาญวาด,agent98@nx1life.example,TH — Bangkok Asok,IA860821,2023-09-15,active,,Manager,Agent,West,2841,10
+A0099,Victor Green,victor.green@nx1life.example,SG — Tampines,IA635860,2010-04-22,active,,Executive,Agent,North,3541,3
+A0100,มูฮำมัด สังข์กรด,agent100@nx1life.example,TH — Bangkok Asok,IA532006,2008-03-07,active,,Manager,Third Party Partner,West,5964,4
+A0101,Miss Hilary Anderson,miss.hilary@nx1life.example,HK — Yau Tsim Mong,IA100182,2007-08-03,active,,Senior Manager,Agent,West,6709,9
+A0102,Ms Emma Morris,ms.emma@nx1life.example,HK — Sha Tin,IA131835,2008-08-30,active,,Senior Manager,Agent,West,2873,5
+A0103,Valerie Hudson,valerie.hudson@nx1life.example,HK — Islands,IA408284,2009-03-08,active,,AVP,Agent,West,6952,8
+A0104,Dr William Rose,dr.william@nx1life.example,SG — Raffles Place,IA976615,2022-12-05,active,,Senior Manager,Online,West,5603,9
+A0105,Melanie Edwards,melanie.edwards@nx1life.example,HK — North,IA639243,2010-10-03,active,,Executive,Agent,West,2312,3
+A0106,Mr Alexander Nelson,mr.alexander@nx1life.example,HK — Southern,IA532676,2019-01-12,active,,Executive,Third Party Partner,North,4951,3
+A0107,Marie North,marie.north@nx1life.example,SG — Tampines,IA495550,2019-08-12,active,,Manager,Agent,North,5511,5
+A0108,Mr Thomas Butcher,mr.thomas@nx1life.example,HK — Central & Western,IA913079,2020-04-15,active,,Manager,Online,North,3225,14
+A0109,Ms Bethany Hunter,ms.bethany@nx1life.example,SG — Raffles Place,IA253411,2007-01-18,active,,Executive,Agent,North,3375,7
+A0110,พันเกล้า บุนยะตีรณะ,agent110@nx1life.example,TH — Bangkok Sathorn,IA542469,2020-04-27,active,,Manager,Agent,West,2193,2
+A0111,Mr Brian Pearce,mr.brian@nx1life.example,HK — Central & Western,IA788333,2013-03-14,active,,Manager,Agent,West,4361,10
+A0112,Mr Thomas Kennedy,mr.thomas@nx1life.example,HK — Central & Western,IA954933,2014-09-26,active,,Executive,Agent,North,4526,1
+A0113,Henry Brown,henry.brown@nx1life.example,HK — North,IA439649,2008-09-09,active,,Manager,Agent,West,4031,2
+A0114,Frances Fletcher,frances.fletcher@nx1life.example,HK — Southern,IA748524,2009-07-01,active,,Senior Manager,Agent,West,4981,9
+A0115,Garry Law-Todd,garry.law-todd@nx1life.example,HK — Tsuen Wan,IA490322,2011-01-23,active,,Executive,Agent,West,4337,3
+A0116,Stanley Fleming-Thompson,stanley.fleming-thompson@nx1life.example,HK — Kwun Tong,IA457225,2011-07-26,active,,Executive,Agent,West,2384,7
+A0117,Frank Stewart,frank.stewart@nx1life.example,HK — Tuen Mun,IA557516,2012-07-17,active,,Executive,Agent,West,4835,1
+A0118,Christian Collins,christian.collins@nx1life.example,HK — Sai Kung,IA715407,2012-12-21,active,,Manager,Third Party Partner,West,5009,3
+A0119,Christian Harding,christian.harding@nx1life.example,SG — Raffles Place,IA612811,2017-07-10,active,,Manager,Agent,West,4677,7
+A0120,เฉลิมรัฐ มิ่งขวัญ,agent120@nx1life.example,TH — Bangkok Asok,IA629637,2013-11-18,active,,AVP,Agent,West,4740,3
+A0121,Reece Wood,reece.wood@nx1life.example,HK — Eastern,IA268247,2023-10-17,active,,Senior Manager,Agent,North,5249,8
+A0122,Mr Simon Roberts,mr.simon@nx1life.example,HK — Southern,IA503893,2022-10-06,active,,Executive,Agent,West,5254,2
+A0123,Maria Rice,maria.rice@nx1life.example,HK — North,IA343501,2007-03-03,active,,Manager,Online,West,5334,3
+A0124,มนัญชยา ภูภักดี,agent124@nx1life.example,TH — Bangkok Sathorn,IA708235,2011-12-13,active,,Manager,Agent,North,4330,2
+A0125,ณปภัช นฤทุกข์,agent125@nx1life.example,TH — Bangkok Sathorn,IA914409,2011-08-19,active,,Manager,Online,West,6172,11
+A0126,Kate Hill,kate.hill@nx1life.example,HK — North,IA744367,2014-04-10,active,,Manager,Agent,West,2265,2
+A0127,Dr Dylan Woodward,dr.dylan@nx1life.example,HK — Kwun Tong,IA215768,2019-01-23,active,,Manager,Agent,West,3591,14
+A0128,Kieran Dunn-Robson,kieran.dunn-robson@nx1life.example,HK — Kowloon City,IA312034,2016-07-15,active,,Executive,Agent,East,2693,3
+A0129,Miss Patricia Rogers,miss.patricia@nx1life.example,HK — Yau Tsim Mong,IA460960,2007-12-28,active,,Executive,Agent,North,5197,4
+A0130,Lesley Noble,lesley.noble@nx1life.example,HK — Tai Po,IA536610,2021-05-15,active,,Manager,Third Party Partner,North,2354,3
+A0131,สุชิน ถนิมมาศ,agent131@nx1life.example,TH — Bangkok Sathorn,IA592150,2022-09-05,active,,Manager,Agent,West,4598,8
+A0132,Catherine Hussain,catherine.hussain@nx1life.example,HK — Kwai Tsing,IA211529,2020-03-12,active,,Executive,Agent,West,3119,2
+A0133,Georgina Gardner,georgina.gardner@nx1life.example,HK — North,IA559772,2011-05-04,active,,Manager,Third Party Partner,North,5376,13
+A0134,Phillip Pearce,phillip.pearce@nx1life.example,HK — Tuen Mun,IA943154,2013-09-30,terminated,,Executive,Agent,North,4160,4
+A0135,Matthew George,matthew.george@nx1life.example,HK — Yau Tsim Mong,IA592508,2015-07-12,active,,Senior Manager,Agent,West,5917,1
+A0136,Dr Heather Jackson,dr.heather@nx1life.example,HK — Kwai Tsing,IA669876,2010-07-26,active,,Executive,Agent,West,3734,10
+A0137,Mathew Robson,mathew.robson@nx1life.example,HK — Islands,IA322860,2008-09-21,active,,Senior Manager,Online,East,3432,2
+A0138,Ms Jane Gray,ms.jane@nx1life.example,HK — North,IA909967,2015-08-06,active,,Executive,Agent,North,2681,4
+A0139,Ms Mandy Martin,ms.mandy@nx1life.example,HK — Kwai Tsing,IA324352,2016-05-05,active,,VP,Agent,North,6243,1
+A0140,Barbara Clarke,barbara.clarke@nx1life.example,HK — Tai Po,IA496387,2006-09-05,active,,Manager,Agent,North,2984,1
+A0141,นาตยา ธรรมนิยม,agent141@nx1life.example,TH — Bangkok Sathorn,IA706936,2024-07-21,active,,Manager,Agent,North,4698,4
+A0142,John Collins,john.collins@nx1life.example,HK — Southern,IA635756,2012-03-15,active,,Executive,Agent,North,2376,3
+A0143,Leslie Farmer,leslie.farmer@nx1life.example,HK — Kowloon City,IA791881,2022-06-25,active,,VP,Agent,West,5255,4
+A0144,Naomi McDonald,naomi.mcdonald@nx1life.example,HK — Kowloon City,IA232600,2013-09-29,active,,Executive,Agent,North,2957,5
+A0145,Mr Dale Hobbs,mr.dale@nx1life.example,HK — Kwai Tsing,IA528323,2014-03-31,active,,Exe,Agent,North,3605,3
+A0146,Josh Taylor,josh.taylor@nx1life.example,HK — Sai Kung,IA772673,2021-08-25,active,,Executive,Agent,West,3940,4
+A0147,Elliott Wright-Brown,elliott.wright-brown@nx1life.example,HK — Tai Po,IA478960,2018-06-09,active,,Manager,Third Party Partner,North,4723,3
+A0148,Dr Terry Burton,dr.terry@nx1life.example,HK — Wan Chai,IA865706,2021-11-04,active,,VP,Agent,North,6082,8
+A0149,Dr Steven White,dr.steven@nx1life.example,HK — Sai Kung,IA175274,2020-03-02,active,,Manager,Agent,North,5745,3
+A0150,Lawrence Freeman,lawrence.freeman@nx1life.example,HK — Islands,IA556986,2021-10-02,active,,AVP,Agent,North,5564,9
+A0151,Billy Perry,billy.perry@nx1life.example,HK — Central & Western,IA977441,2007-01-06,active,,Manager,Agent,North,2048,8
+A0152,Jane Foster,jane.foster@nx1life.example,SG — Tampines,IA845725,2017-11-03,active,,Manager,Agent,North,4329,4
+A0153,Rebecca Hughes,rebecca.hughes@nx1life.example,HK — Tuen Mun,IA781759,2023-08-09,active,,Senior Manager,Agent,North,4574,4
+A0154,Clive Williams,clive.williams@nx1life.example,HK — Tsuen Wan,IA758332,2011-05-11,active,,Manager,Third Party Partner,North,4213,3
+A0155,Karen Slater,karen.slater@nx1life.example,HK — Wong Tai Sin,IA406820,2024-05-20,active,,Manager,Third Party Partner,West,3142,13
+A0156,Miss Teresa Ellis,miss.teresa@nx1life.example,HK — Sham Shui Po,IA776900,2024-11-15,active,,Manager,Agent,West,4598,7
+A0157,Jordan Davison,jordan.davison@nx1life.example,HK — Islands,IA673634,2006-02-27,active,,AVP,Online,West,8215,10
+A0158,Joyce Rowley,joyce.rowley@nx1life.example,HK — Islands,IA189912,2006-03-13,active,,VP,Agent,West,9426,9
+A0159,Henry Murphy,henry.murphy@nx1life.example,HK — Tsuen Wan,IA711836,2012-06-10,active,,Executive,Agent,West,3009,5
+A0160,Stephanie Rees,stephanie.rees@nx1life.example,SG — Raffles Place,IA847121,2020-06-17,active,,AVP,Agent,North,4544,9
+A0161,Damian Berry,damian.berry@nx1life.example,HK — Sham Shui Po,IA521456,2014-01-31,active,,Manager,Agent,West,3140,7
+A0162,ศรายุธ ฉัตรอภิเที่ยงค่ำ,agent162@nx1life.example,TH — Bangkok Sathorn,IA826894,2013-11-25,active,,Manager,Third Party Partner,North,2121,0
+A0163,Amy Burton-Hunt,amy.burton-hunt@nx1life.example,SG — Tampines,IA210002,2017-08-11,active,,Manager,Agent,West,2034,9
+A0164,Dr Billy Lewis,dr.billy@nx1life.example,HK — Tai Po,IA247628,2023-10-22,active,,Manager,Third Party Partner,North,4498,3
+A0165,ปิยะชาติ สงประเสริฐ,agent165@nx1life.example,TH — Bangkok Asok,IA316869,2018-12-05,active,,Executive,Agent,North,4815,1
+A0166,Natalie Lee,natalie.lee@nx1life.example,HK — North,IA478820,2023-04-15,active,,Executive,Agent,West,2750,3
+A0167,Jacqueline Harding,jacqueline.harding@nx1life.example,SG — Tampines,IA396531,2018-11-01,active,,Manager,Online,West,3732,2
+A0168,Henry Thompson,henry.thompson@nx1life.example,HK — Kwai Tsing,IA662829,2015-05-19,active,,Executive,Agent,West,3275,2
+A0169,Miss Jenna Moore,miss.jenna@nx1life.example,SG — Raffles Place,IA686311,2015-10-29,active,,Executive,Third Party Partner,West,2943,1
+A0170,Harriet Harvey,harriet.harvey@nx1life.example,HK — Yuen Long,IA180314,2007-03-26,active,,AVP,Agent,North,7514,17
+A0171,Ms Lorraine Harris,ms.lorraine@nx1life.example,HK — Tsuen Wan,IA800912,2007-04-29,active,,VP,Agent,North,9540,6
+A0172,Shaun Davies,shaun.davies@nx1life.example,HK — Yuen Long,IA753364,2019-07-13,active,,Manager,Third Party Partner,West,5059,2
+A0173,ประเสริฐ ทองประดิฐ,agent173@nx1life.example,TH — Bangkok Sathorn,IA912118,2018-11-05,active,,AVP,Third Party Partner,North,3564,8
+A0174,Joshua Ward,joshua.ward@nx1life.example,HK — Yuen Long,IA604777,2006-11-22,active,,Executive,Agent,North,4198,4
+A0175,Aimee Walker,aimee.walker@nx1life.example,HK — Kwun Tong,IA229339,2021-09-17,active,,Executive,Agent,North,4868,3
+A0176,Bradley Chapman,bradley.chapman@nx1life.example,HK — Wong Tai Sin,IA269420,2009-02-04,active,,Executive,Agent,West,4991,4
+A0177,Mr Sam Davies,mr.sam@nx1life.example,SG — Raffles Place,IA801037,2018-03-26,active,,AVP,Online,West,6712,2
+A0178,Mitchell Richardson,mitchell.richardson@nx1life.example,HK — Sha Tin,IA431356,2007-02-09,active,,Executive,Agent,North,3477,5
+A0179,Miss Sally Price,miss.sally@nx1life.example,HK — Eastern,IA347482,2023-06-11,active,,VP,Third Party Partner,West,8549,6
+A0180,Oliver Glover,oliver.glover@nx1life.example,HK — Wan Chai,IA217247,2018-06-18,active,,Senior Manager,Agent,West,5223,7
+A0181,Simon Thomas-Murphy,simon.thomas-murphy@nx1life.example,HK — Yuen Long,IA800471,2016-08-09,active,,Senior Manager,Agent,North,7348,5
+A0182,Catherine Jones-Day,catherine.jones-day@nx1life.example,HK — Eastern,IA663023,2013-12-27,active,,Executive,Agent,West,2133,3
+A0183,Margaret Gregory-Roberts,margaret.gregory-roberts@nx1life.example,HK — Eastern,IA809902,2018-01-01,active,,Executive,Agent,North,3517,0
+A0184,Lesley Taylor,lesley.taylor@nx1life.example,HK — Tsuen Wan,IA917295,2006-07-08,active,,Manager,Agent,North,4958,1
+A0185,Leonard Frost,leonard.frost@nx1life.example,HK — Kowloon City,IA404492,2023-09-17,active,,Manager,Agent,North,5444,8
+A0186,Dr Eric Shah,dr.eric@nx1life.example,HK — Sai Kung,IA309177,2016-05-04,active,,Senior Manager,Agent,West,5767,3
+A0187,Kyle Johnson,kyle.johnson@nx1life.example,HK — Wan Chai,IA998228,2022-04-06,active,,AVP,Third Party Partner,East,5084,3
+A0188,Graeme Little-Cook,graeme.little-cook@nx1life.example,HK — Yuen Long,IA357473,2008-08-21,active,,Manager,Agent,North,3948,10
+A0189,สุภัทริดา นุตตาร,agent189@nx1life.example,TH — Bangkok Asok,IA587691,2009-06-06,active,,Senior Manager,Agent,West,3757,1
+A0190,Jacqueline Lewis-Evans,jacqueline.lewis-evans@nx1life.example,HK — Kowloon City,IA140103,2006-01-11,active,,Executive,Agent,West,4637,1
+A0191,Terry Smith,terry.smith@nx1life.example,HK — Islands,IA414643,2009-03-05,terminated,,Executive,Agent,North,4814,2
+A0192,Henry Brookes,henry.brookes@nx1life.example,SG — Raffles Place,IA535718,2009-03-06,active,,Executive,Agent,West,4085,3
+A0193,Miss Beverley Johnson,miss.beverley@nx1life.example,SG — Raffles Place,IA433742,2025-05-22,active,,Executive,Agent,West,2124,11
+A0194,Dr Mathew Harris,dr.mathew@nx1life.example,HK — Wong Tai Sin,IA667060,2020-10-16,active,,Executive,Third Party Partner,West,3991,0
+A0195,Dr Norman Jones,dr.norman@nx1life.example,HK — Yau Tsim Mong,IA296991,2023-09-30,active,,Senior Manager,Agent,North,3177,10
+A0196,Lynn Barnett-Hughes,lynn.barnett-hughes@nx1life.example,HK — Kwun Tong,IA985979,2011-03-05,active,,AVP,Agent,West,5435,10
+A0197,กุลปรียา บินดี,agent197@nx1life.example,TH — Bangkok Sathorn,IA789034,2013-11-27,active,,Executive,Agent,North,3846,3
+A0198,Nigel Smith,nigel.smith@nx1life.example,HK — Yuen Long,IA952694,2016-04-01,active,,Executive,Agent,West,4112,6
+A0199,Jean Stevens-Thompson,jean.stevens-thompson@nx1life.example,HK — Kwun Tong,IA899043,2008-11-08,active,,VP,Agent,North,7532,8
+A0200,Dr Zoe Murphy,dr.zoe@nx1life.example,HK — Tsuen Wan,IA407923,2020-06-20,active,,Executive,Agent,West,4320,7
