@@ -1,0 +1,341 @@
+vhis_claim_id,vhis_policy_id,diagnosis_code,diagnosis_description,procedure,admission_date,discharge_date,nights,room_class,billed_amount,eligible_amount,paid_amount,status
+VC00001,VH00011,K63.5,colonic polyp,colonoscopy with polypectomy,2026-05-08,2026-05-11,3,private room,23200,21159,21159,paid
+VC00002,VH00016,H25.9,senile cataract,phacoemulsification with lens implant,2025-12-20,2025-12-20,0,general ward,51500,46341,36341,declined
+VC00003,VH00019,J18.9,pneumonia,medical admission,2026-03-07,2026-03-12,5,private room,38300,36149,36149,pending
+VC00004,VH00023,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2021-10-16,2021-10-18,2,general ward,77400,53274,53274,paid
+VC00005,VH00043,K63.5,colonic polyp,colonoscopy with polypectomy,2022-02-10,2022-02-16,6,general ward,18100,17114,17114,paid
+VC00006,VH00050,J18.9,pneumonia,medical admission,2020-08-06,2020-08-14,8,general ward,74600,54141,54141,paid
+VC00007,VH00050,K63.5,colonic polyp,colonoscopy with polypectomy,2021-10-08,2021-10-10,2,general ward,32900,26084,26084,paid
+VC00008,VH00051,K35.8,acute appendicitis,laparoscopic appendicectomy,2025-07-09,2025-07-10,1,semi-private room,92900,80169,80169,paid
+VC00009,VH00051,M23.2,meniscus tear,knee arthroscopy,2025-06-03,2025-06-04,1,semi-private room,128400,122620,122620,paid
+VC00010,VH00055,K80.2,gallstones,laparoscopic cholecystectomy,2026-06-25,2026-07-01,6,semi-private room,94500,92908,72908,paid
+VC00011,VH00063,K35.8,acute appendicitis,laparoscopic appendicectomy,2026-03-06,2026-03-08,2,semi-private room,99500,94787,74787,pending
+VC00012,VH00063,H25.9,senile cataract,phacoemulsification with lens implant,2023-06-29,2023-06-29,0,semi-private room,37200,35697,15697,paid
+VC00013,VH00066,K40.9,inguinal hernia,laparoscopic hernia repair,2025-05-30,2025-06-05,6,general ward,87700,70605,70605,paid
+VC00014,VH00074,M23.2,meniscus tear,knee arthroscopy,2021-07-18,2021-07-19,1,general ward,137800,135568,125568,paid
+VC00015,VH00077,K80.2,gallstones,laparoscopic cholecystectomy,2026-06-12,2026-06-18,6,private room,107400,106302,106302,paid
+VC00016,VH00092,K80.2,gallstones,laparoscopic cholecystectomy,2026-06-01,2026-06-05,4,general ward,95100,91788,91788,paid
+VC00017,VH00092,J18.9,pneumonia,medical admission,2026-04-23,2026-04-28,5,general ward,37500,35545,35545,pending
+VC00018,VH00095,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2021-04-20,2021-04-26,6,general ward,84000,70976,70976,paid
+VC00019,VH00099,K35.8,acute appendicitis,laparoscopic appendicectomy,2025-12-04,2025-12-06,2,semi-private room,86600,76107,56107,paid
+VC00020,VH00100,K63.5,colonic polyp,colonoscopy with polypectomy,2022-01-12,2022-01-12,0,general ward,25000,22579,22579,paid
+VC00021,VH00103,M23.2,meniscus tear,knee arthroscopy,2022-12-07,2022-12-07,0,general ward,80900,59691,59691,paid
+VC00022,VH00127,J18.9,pneumonia,medical admission,2025-12-31,2026-01-06,6,general ward,27800,17795,17795,paid
+VC00023,VH00127,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2026-03-09,2026-03-10,1,general ward,93200,63804,63804,paid
+VC00024,VH00132,H25.9,senile cataract,phacoemulsification with lens implant,2026-07-02,2026-07-03,1,general ward,47800,32987,32987,paid
+VC00025,VH00136,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2025-08-07,2025-08-08,1,private room,90600,85781,65781,paid
+VC00026,VH00139,M23.2,meniscus tear,knee arthroscopy,2025-07-21,2025-07-24,3,semi-private room,101800,93101,83101,paid
+VC00027,VH00151,J34.2,deviated nasal septum,septoplasty,2021-12-01,2021-12-02,1,general ward,60200,58766,58766,paid
+VC00028,VH00152,K40.9,inguinal hernia,laparoscopic hernia repair,2023-11-17,2023-11-18,1,semi-private room,87500,74764,64764,declined
+VC00029,VH00176,K35.8,acute appendicitis,laparoscopic appendicectomy,2025-02-25,2025-03-03,6,general ward,85500,54827,54827,paid
+VC00030,VH00181,K40.9,inguinal hernia,laparoscopic hernia repair,2025-09-27,2025-09-28,1,general ward,58200,35859,35859,paid
+VC00031,VH00186,M23.2,meniscus tear,knee arthroscopy,2025-05-01,2025-05-03,2,semi-private room,90300,83059,63059,paid
+VC00032,VH00186,K40.9,inguinal hernia,laparoscopic hernia repair,2024-03-07,2024-03-07,0,semi-private room,86500,76057,56057,pending
+VC00033,VH00190,K35.8,acute appendicitis,laparoscopic appendicectomy,2024-08-19,2024-08-23,4,general ward,108300,76374,76374,paid
+VC00034,VH00194,K40.9,inguinal hernia,laparoscopic hernia repair,2025-09-30,2025-10-01,1,general ward,67000,50681,50681,paid
+VC00035,VH00194,K35.8,acute appendicitis,laparoscopic appendicectomy,2025-02-08,2025-02-08,0,general ward,83400,61212,61212,paid
+VC00036,VH00196,K80.2,gallstones,laparoscopic cholecystectomy,2025-08-21,2025-08-21,0,semi-private room,136400,130931,120931,paid
+VC00037,VH00201,K63.5,colonic polyp,colonoscopy with polypectomy,2025-04-17,2025-04-23,6,general ward,18000,11236,11236,paid
+VC00038,VH00224,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2024-10-23,2024-10-29,6,private room,52000,44234,34234,paid
+VC00039,VH00231,M23.2,meniscus tear,knee arthroscopy,2024-03-26,2024-03-28,2,general ward,130100,109197,109197,paid
+VC00040,VH00234,H25.9,senile cataract,phacoemulsification with lens implant,2026-05-14,2026-05-16,2,general ward,32700,25756,25756,paid
+VC00041,VH00241,J18.9,pneumonia,medical admission,2025-04-20,2025-04-28,8,semi-private room,47900,41372,41372,paid
+VC00042,VH00243,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2026-06-06,2026-06-10,4,semi-private room,65300,59540,59540,paid
+VC00043,VH00243,K80.2,gallstones,laparoscopic cholecystectomy,2025-06-15,2025-06-19,4,semi-private room,138500,128340,128340,paid
+VC00044,VH00245,K35.8,acute appendicitis,laparoscopic appendicectomy,2024-10-09,2024-10-11,2,semi-private room,108800,103577,93577,paid
+VC00045,VH00245,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2023-08-06,2023-08-07,1,semi-private room,56600,51013,41013,paid
+VC00046,VH00256,J18.9,pneumonia,medical admission,2025-12-29,2026-01-02,4,general ward,51400,40038,40038,pending
+VC00047,VH00265,D25.9,uterine fibroid,laparoscopic myomectomy,2022-12-30,2022-12-31,1,semi-private room,111000,103028,93028,paid
+VC00048,VH00269,D25.9,uterine fibroid,laparoscopic myomectomy,2022-04-25,2022-04-26,1,general ward,114900,110645,110645,pending
+VC00049,VH00271,K63.5,colonic polyp,colonoscopy with polypectomy,2026-05-05,2026-05-07,2,semi-private room,15400,14044,4044,paid
+VC00050,VH00281,K35.8,acute appendicitis,laparoscopic appendicectomy,2025-01-27,2025-01-31,4,general ward,84100,52759,52759,paid
+VC00051,VH00302,J18.9,pneumonia,medical admission,2026-07-04,2026-07-07,3,semi-private room,59700,58335,48335,pending
+VC00052,VH00329,K40.9,inguinal hernia,laparoscopic hernia repair,2026-02-01,2026-02-02,1,semi-private room,84700,72584,62584,paid
+VC00053,VH00330,K40.9,inguinal hernia,laparoscopic hernia repair,2025-05-18,2025-05-18,0,general ward,89400,65610,65610,paid
+VC00054,VH00349,K40.9,inguinal hernia,laparoscopic hernia repair,2025-05-24,2025-05-26,2,general ward,58200,42131,42131,pending
+VC00055,VH00356,K35.8,acute appendicitis,laparoscopic appendicectomy,2026-05-18,2026-05-19,1,general ward,88700,65108,65108,pending
+VC00056,VH00357,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2024-12-20,2024-12-22,2,general ward,78000,54998,54998,paid
+VC00057,VH00358,M23.2,meniscus tear,knee arthroscopy,2020-05-08,2020-05-08,0,general ward,89700,85577,65577,paid
+VC00058,VH00371,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2023-08-19,2023-08-22,3,semi-private room,77700,77034,67034,paid
+VC00059,VH00374,D25.9,uterine fibroid,laparoscopic myomectomy,2020-05-24,2020-05-25,1,private room,265900,249062,249062,paid
+VC00060,VH00376,M23.2,meniscus tear,knee arthroscopy,2025-10-10,2025-10-11,1,semi-private room,89900,89215,79215,paid
+VC00061,VH00376,K80.2,gallstones,laparoscopic cholecystectomy,2024-01-23,2024-01-29,6,semi-private room,102100,89146,79146,paid
+VC00062,VH00378,J18.9,pneumonia,medical admission,2026-06-10,2026-06-17,7,general ward,42200,26164,26164,paid
+VC00063,VH00384,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2024-07-16,2024-07-22,6,general ward,77600,54193,54193,paid
+VC00064,VH00388,K35.8,acute appendicitis,laparoscopic appendicectomy,2023-03-04,2023-03-06,2,private room,82800,81420,71420,paid
+VC00065,VH00388,K40.9,inguinal hernia,laparoscopic hernia repair,2020-09-17,2020-09-23,6,private room,81200,76681,66681,paid
+VC00066,VH00393,K80.2,gallstones,laparoscopic cholecystectomy,2025-10-16,2025-10-18,2,general ward,114500,87853,87853,paid
+VC00067,VH00406,M23.2,meniscus tear,knee arthroscopy,2026-02-12,2026-02-15,3,private room,101200,88531,78531,paid
+VC00068,VH00411,J18.9,pneumonia,medical admission,2026-06-22,2026-06-28,6,semi-private room,44000,38447,38447,paid
+VC00069,VH00421,K35.8,acute appendicitis,laparoscopic appendicectomy,2026-06-06,2026-06-07,1,semi-private room,86800,80838,60838,paid
+VC00070,VH00421,K40.9,inguinal hernia,laparoscopic hernia repair,2026-03-15,2026-03-17,2,semi-private room,76500,68590,48590,pending
+VC00071,VH00428,M23.2,meniscus tear,knee arthroscopy,2026-05-23,2026-05-24,1,general ward,105700,104116,84116,paid
+VC00072,VH00435,K35.8,acute appendicitis,laparoscopic appendicectomy,2022-05-31,2022-06-02,2,private room,82900,76487,76487,paid
+VC00073,VH00435,M23.2,meniscus tear,knee arthroscopy,2025-04-08,2025-04-12,4,private room,87600,81445,81445,paid
+VC00074,VH00437,M23.2,meniscus tear,knee arthroscopy,2026-04-07,2026-04-11,4,semi-private room,80700,69335,59335,paid
+VC00075,VH00442,K35.8,acute appendicitis,laparoscopic appendicectomy,2026-02-24,2026-02-27,3,general ward,92400,73330,73330,paid
+VC00076,VH00448,H25.9,senile cataract,phacoemulsification with lens implant,2026-02-20,2026-02-20,0,general ward,31600,21955,21955,paid
+VC00077,VH00448,K80.2,gallstones,laparoscopic cholecystectomy,2025-06-10,2025-06-14,4,general ward,139600,104345,104345,pending
+VC00078,VH00449,D25.9,uterine fibroid,laparoscopic myomectomy,2026-05-17,2026-05-18,1,private room,233700,220092,200092,paid
+VC00079,VH00458,J34.2,deviated nasal septum,septoplasty,2022-07-16,2022-07-17,1,semi-private room,64800,61221,51221,paid
+VC00080,VH00468,H25.9,senile cataract,phacoemulsification with lens implant,2025-07-21,2025-07-25,4,general ward,44900,35674,35674,paid
+VC00081,VH00468,K40.9,inguinal hernia,laparoscopic hernia repair,2024-09-25,2024-09-27,2,general ward,63900,46453,46453,paid
+VC00082,VH00473,J34.2,deviated nasal septum,septoplasty,2026-03-15,2026-03-16,1,general ward,60600,45816,45816,paid
+VC00083,VH00482,K35.8,acute appendicitis,laparoscopic appendicectomy,2026-01-30,2026-02-03,4,general ward,76700,50919,50919,paid
+VC00084,VH00482,K63.5,colonic polyp,colonoscopy with polypectomy,2026-02-27,2026-03-01,2,general ward,22100,18272,18272,paid
+VC00085,VH00487,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2025-07-29,2025-07-31,2,semi-private room,69500,59079,49079,paid
+VC00086,VH00488,H25.9,senile cataract,phacoemulsification with lens implant,2025-07-30,2025-07-31,1,general ward,37000,32901,32901,paid
+VC00087,VH00494,K35.8,acute appendicitis,laparoscopic appendicectomy,2024-03-12,2024-03-15,3,general ward,101700,101688,81688,paid
+VC00088,VH00495,D25.9,uterine fibroid,laparoscopic myomectomy,2025-04-07,2025-04-11,4,general ward,129500,119451,99451,paid
+VC00089,VH00495,D25.9,uterine fibroid,laparoscopic myomectomy,2025-02-02,2025-02-08,6,general ward,128400,116960,96960,paid
+VC00090,VH00506,K80.2,gallstones,laparoscopic cholecystectomy,2023-03-27,2023-04-02,6,semi-private room,142200,137320,137320,paid
+VC00091,VH00521,K35.8,acute appendicitis,laparoscopic appendicectomy,2026-03-01,2026-03-02,1,semi-private room,84400,74457,64457,paid
+VC00092,VH00546,D25.9,uterine fibroid,laparoscopic myomectomy,2025-12-01,2025-12-03,2,semi-private room,122900,120052,120052,paid
+VC00093,VH00556,K80.2,gallstones,laparoscopic cholecystectomy,2023-06-28,2023-07-04,6,general ward,118700,107231,107231,paid
+VC00094,VH00556,M23.2,meniscus tear,knee arthroscopy,2021-09-24,2021-09-26,2,general ward,89700,89438,89438,pending
+VC00095,VH00557,J34.2,deviated nasal septum,septoplasty,2023-04-28,2023-04-29,1,private room,68300,63683,43683,paid
+VC00096,VH00557,D25.9,uterine fibroid,laparoscopic myomectomy,2024-04-22,2024-04-25,3,private room,117000,113884,93884,paid
+VC00097,VH00582,K80.2,gallstones,laparoscopic cholecystectomy,2022-02-27,2022-03-01,2,semi-private room,107700,107104,107104,paid
+VC00098,VH00582,J34.2,deviated nasal septum,septoplasty,2024-11-11,2024-11-11,0,semi-private room,50300,44686,44686,paid
+VC00099,VH00593,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2024-04-25,2024-04-26,1,semi-private room,52300,47258,37258,paid
+VC00100,VH00596,K63.5,colonic polyp,colonoscopy with polypectomy,2026-04-23,2026-04-25,2,general ward,23700,19440,19440,paid
+VC00101,VH00597,K63.5,colonic polyp,colonoscopy with polypectomy,2025-05-29,2025-05-31,2,general ward,34300,25996,25996,paid
+VC00102,VH00597,K80.2,gallstones,laparoscopic cholecystectomy,2026-04-30,2026-05-02,2,general ward,125700,92653,92653,paid
+VC00103,VH00609,D25.9,uterine fibroid,laparoscopic myomectomy,2025-08-12,2025-08-13,1,semi-private room,143000,138615,138615,paid
+VC00104,VH00627,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2022-02-07,2022-02-08,1,semi-private room,73800,70597,60597,paid
+VC00105,VH00635,K40.9,inguinal hernia,laparoscopic hernia repair,2024-04-03,2024-04-06,3,semi-private room,70000,67256,47256,paid
+VC00106,VH00636,J18.9,pneumonia,medical admission,2025-09-14,2025-09-19,5,private room,26000,25939,25939,paid
+VC00107,VH00639,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2024-03-09,2024-03-09,0,private room,76600,72017,62017,paid
+VC00108,VH00674,K35.8,acute appendicitis,laparoscopic appendicectomy,2024-10-06,2024-10-06,0,general ward,96000,71217,71217,paid
+VC00109,VH00687,D25.9,uterine fibroid,laparoscopic myomectomy,2021-01-19,2021-01-23,4,general ward,141600,100025,100025,pending
+VC00110,VH00689,K35.8,acute appendicitis,laparoscopic appendicectomy,2024-07-09,2024-07-10,1,general ward,97300,60861,60861,paid
+VC00111,VH00691,K63.5,colonic polyp,colonoscopy with polypectomy,2026-03-20,2026-03-21,1,semi-private room,23500,21006,21006,paid
+VC00112,VH00712,K80.2,gallstones,laparoscopic cholecystectomy,2024-07-11,2024-07-12,1,general ward,113200,90806,90806,paid
+VC00113,VH00724,H25.9,senile cataract,phacoemulsification with lens implant,2021-12-20,2021-12-26,6,semi-private room,31100,31074,21074,paid
+VC00114,VH00728,D25.9,uterine fibroid,laparoscopic myomectomy,2021-04-21,2021-04-21,0,general ward,132500,109429,109429,paid
+VC00115,VH00731,M23.2,meniscus tear,knee arthroscopy,2024-01-31,2024-02-04,4,general ward,116400,94667,94667,paid
+VC00116,VH00731,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2024-03-20,2024-03-22,2,general ward,80300,62803,62803,paid
+VC00117,VH00767,J34.2,deviated nasal septum,septoplasty,2022-03-07,2022-03-08,1,general ward,65200,49839,49839,paid
+VC00118,VH00785,M23.2,meniscus tear,knee arthroscopy,2025-09-07,2025-09-08,1,semi-private room,137700,124711,114711,paid
+VC00119,VH00786,K35.8,acute appendicitis,laparoscopic appendicectomy,2025-04-11,2025-04-12,1,general ward,107100,75650,75650,declined
+VC00120,VH00787,H25.9,senile cataract,phacoemulsification with lens implant,2020-12-04,2020-12-08,4,semi-private room,35200,33618,33618,paid
+VC00121,VH00790,H25.9,senile cataract,phacoemulsification with lens implant,2022-04-26,2022-04-28,2,general ward,41500,24924,24924,paid
+VC00122,VH00790,K35.8,acute appendicitis,laparoscopic appendicectomy,2022-02-17,2022-02-19,2,general ward,86400,57241,57241,paid
+VC00123,VH00791,K63.5,colonic polyp,colonoscopy with polypectomy,2024-09-11,2024-09-15,4,general ward,26700,21818,21818,paid
+VC00124,VH00794,K35.8,acute appendicitis,laparoscopic appendicectomy,2026-04-13,2026-04-14,1,semi-private room,82300,80010,80010,paid
+VC00125,VH00795,K35.8,acute appendicitis,laparoscopic appendicectomy,2024-04-28,2024-05-01,3,semi-private room,81100,80513,80513,paid
+VC00126,VH00796,D25.9,uterine fibroid,laparoscopic myomectomy,2022-03-25,2022-03-28,3,general ward,81200,72638,62638,paid
+VC00127,VH00809,H25.9,senile cataract,phacoemulsification with lens implant,2025-09-11,2025-09-13,2,semi-private room,50200,42832,42832,paid
+VC00128,VH00812,J34.2,deviated nasal septum,septoplasty,2026-04-25,2026-05-01,6,semi-private room,62800,56997,56997,paid
+VC00129,VH00813,J34.2,deviated nasal septum,septoplasty,2024-01-04,2024-01-05,1,private room,56100,55463,55463,paid
+VC00130,VH00815,J34.2,deviated nasal septum,septoplasty,2022-05-09,2022-05-15,6,semi-private room,53600,45635,35635,paid
+VC00131,VH00821,J18.9,pneumonia,medical admission,2023-01-09,2023-01-14,5,semi-private room,53000,52900,52900,declined
+VC00132,VH00826,J18.9,pneumonia,medical admission,2026-05-01,2026-05-05,4,semi-private room,46300,45636,35636,paid
+VC00133,VH00826,J34.2,deviated nasal septum,septoplasty,2024-08-10,2024-08-14,4,semi-private room,75200,67341,57341,paid
+VC00134,VH00831,K35.8,acute appendicitis,laparoscopic appendicectomy,2026-03-18,2026-03-19,1,general ward,93200,56441,56441,paid
+VC00135,VH00851,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2021-02-20,2021-02-24,4,private room,88200,75743,65743,paid
+VC00136,VH00856,J34.2,deviated nasal septum,septoplasty,2025-11-29,2025-11-29,0,general ward,52700,42566,42566,paid
+VC00137,VH00876,K63.5,colonic polyp,colonoscopy with polypectomy,2024-05-29,2024-06-04,6,semi-private room,68800,60795,60795,paid
+VC00138,VH00878,K63.5,colonic polyp,colonoscopy with polypectomy,2023-11-18,2023-11-18,0,general ward,25700,20129,20129,pending
+VC00139,VH00890,K35.8,acute appendicitis,laparoscopic appendicectomy,2025-06-29,2025-07-01,2,semi-private room,82700,76864,66864,paid
+VC00140,VH00896,H25.9,senile cataract,phacoemulsification with lens implant,2025-04-15,2025-04-17,2,general ward,53600,32416,32416,paid
+VC00141,VH00902,K35.8,acute appendicitis,laparoscopic appendicectomy,2026-04-16,2026-04-17,1,semi-private room,79000,71465,51465,paid
+VC00142,VH00911,H25.9,senile cataract,phacoemulsification with lens implant,2024-08-23,2024-08-25,2,general ward,36300,29291,29291,pending
+VC00143,VH00911,K40.9,inguinal hernia,laparoscopic hernia repair,2024-10-14,2024-10-15,1,general ward,86100,69403,69403,paid
+VC00144,VH00913,K80.2,gallstones,laparoscopic cholecystectomy,2026-05-31,2026-06-04,4,general ward,122400,80402,80402,paid
+VC00145,VH00917,H25.9,senile cataract,phacoemulsification with lens implant,2025-06-23,2025-06-24,1,general ward,51500,36901,36901,pending
+VC00146,VH00917,K63.5,colonic polyp,colonoscopy with polypectomy,2023-09-14,2023-09-20,6,general ward,23600,16544,16544,declined
+VC00147,VH00925,K35.8,acute appendicitis,laparoscopic appendicectomy,2022-04-16,2022-04-16,0,general ward,81800,65349,65349,paid
+VC00148,VH00934,K63.5,colonic polyp,colonoscopy with polypectomy,2020-02-26,2020-02-27,1,general ward,23200,15162,15162,paid
+VC00149,VH00941,K80.2,gallstones,laparoscopic cholecystectomy,2024-09-25,2024-09-26,1,semi-private room,133200,120947,120947,paid
+VC00150,VH00944,H25.9,senile cataract,phacoemulsification with lens implant,2023-08-09,2023-08-13,4,semi-private room,54000,47736,47736,paid
+VC00151,VH00944,K40.9,inguinal hernia,laparoscopic hernia repair,2025-02-07,2025-02-10,3,semi-private room,73900,62902,62902,paid
+VC00152,VH00951,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2023-05-31,2023-06-04,4,general ward,79200,47779,47779,paid
+VC00153,VH00955,K63.5,colonic polyp,colonoscopy with polypectomy,2025-10-31,2025-11-06,6,general ward,52000,45145,45145,declined
+VC00154,VH00957,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2023-10-11,2023-10-17,6,semi-private room,62500,59344,59344,declined
+VC00155,VH00964,K63.5,colonic polyp,colonoscopy with polypectomy,2025-12-15,2025-12-15,0,semi-private room,16900,15136,5136,paid
+VC00156,VH00964,K40.9,inguinal hernia,laparoscopic hernia repair,2025-09-20,2025-09-26,6,semi-private room,75900,73626,63626,paid
+VC00157,VH00973,K63.5,colonic polyp,colonoscopy with polypectomy,2023-07-03,2023-07-04,1,private room,25400,25140,15140,paid
+VC00158,VH00975,K40.9,inguinal hernia,laparoscopic hernia repair,2021-12-11,2021-12-12,1,general ward,54600,43481,43481,paid
+VC00159,VH00989,K35.8,acute appendicitis,laparoscopic appendicectomy,2025-01-07,2025-01-13,6,semi-private room,99000,95422,95422,paid
+VC00160,VH00990,M23.2,meniscus tear,knee arthroscopy,2023-01-01,2023-01-04,3,general ward,81400,73992,73992,paid
+VC00161,VH00990,K63.5,colonic polyp,colonoscopy with polypectomy,2022-02-14,2022-02-14,0,general ward,19800,17340,17340,paid
+VC00162,VH00992,K80.2,gallstones,laparoscopic cholecystectomy,2025-01-19,2025-01-22,3,general ward,126600,76004,76004,paid
+VC00163,VH00998,K40.9,inguinal hernia,laparoscopic hernia repair,2021-07-30,2021-08-01,2,general ward,196100,158558,158558,paid
+VC00164,VH01007,H25.9,senile cataract,phacoemulsification with lens implant,2022-03-12,2022-03-18,6,general ward,52400,50140,50140,paid
+VC00165,VH01028,D25.9,uterine fibroid,laparoscopic myomectomy,2022-06-07,2022-06-08,1,semi-private room,153700,145094,145094,paid
+VC00166,VH01046,J34.2,deviated nasal septum,septoplasty,2021-01-08,2021-01-10,2,general ward,74300,49797,49797,paid
+VC00167,VH01051,K40.9,inguinal hernia,laparoscopic hernia repair,2022-07-25,2022-07-26,1,general ward,68800,54389,54389,paid
+VC00168,VH01059,K40.9,inguinal hernia,laparoscopic hernia repair,2026-04-17,2026-04-21,4,general ward,54300,36084,36084,paid
+VC00169,VH01060,K63.5,colonic polyp,colonoscopy with polypectomy,2024-11-20,2024-11-20,0,semi-private room,19800,19633,0,paid
+VC00170,VH01061,D25.9,uterine fibroid,laparoscopic myomectomy,2026-02-08,2026-02-12,4,general ward,152400,107637,107637,paid
+VC00171,VH01076,K40.9,inguinal hernia,laparoscopic hernia repair,2026-04-01,2026-04-03,2,semi-private room,74200,73090,53090,pending
+VC00172,VH01079,K35.8,acute appendicitis,laparoscopic appendicectomy,2026-02-07,2026-02-13,6,general ward,96300,82572,82572,paid
+VC00173,VH01081,K40.9,inguinal hernia,laparoscopic hernia repair,2021-12-05,2021-12-07,2,general ward,84000,67064,67064,pending
+VC00174,VH01089,K35.8,acute appendicitis,laparoscopic appendicectomy,2021-11-14,2021-11-15,1,general ward,77700,63354,63354,paid
+VC00175,VH01108,J18.9,pneumonia,medical admission,2025-09-11,2025-09-14,3,private room,31900,29098,29098,pending
+VC00176,VH01124,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2023-06-20,2023-06-20,0,semi-private room,78500,75625,65625,paid
+VC00177,VH01130,D25.9,uterine fibroid,laparoscopic myomectomy,2024-08-05,2024-08-11,6,private room,81200,74605,64605,paid
+VC00178,VH01132,J34.2,deviated nasal septum,septoplasty,2025-07-26,2025-07-27,1,semi-private room,77400,68515,68515,paid
+VC00179,VH01137,H25.9,senile cataract,phacoemulsification with lens implant,2026-02-22,2026-02-26,4,private room,39700,38097,38097,pending
+VC00180,VH01137,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2025-08-31,2025-09-01,1,private room,133000,121652,121652,paid
+VC00181,VH01139,D25.9,uterine fibroid,laparoscopic myomectomy,2025-10-05,2025-10-06,1,semi-private room,117500,114431,114431,paid
+VC00182,VH01144,K63.5,colonic polyp,colonoscopy with polypectomy,2025-12-07,2025-12-08,1,private room,33200,29670,29670,pending
+VC00183,VH01144,K80.2,gallstones,laparoscopic cholecystectomy,2026-01-18,2026-01-20,2,private room,126000,109330,109330,paid
+VC00184,VH01148,K40.9,inguinal hernia,laparoscopic hernia repair,2021-08-20,2021-08-26,6,semi-private room,58000,50440,40440,paid
+VC00185,VH01151,K40.9,inguinal hernia,laparoscopic hernia repair,2022-07-25,2022-07-27,2,private room,68200,61514,61514,paid
+VC00186,VH01151,D25.9,uterine fibroid,laparoscopic myomectomy,2023-12-22,2023-12-24,2,private room,158400,143530,143530,paid
+VC00187,VH01155,K63.5,colonic polyp,colonoscopy with polypectomy,2024-12-11,2024-12-17,6,general ward,23200,14588,14588,paid
+VC00188,VH01157,M23.2,meniscus tear,knee arthroscopy,2023-01-12,2023-01-13,1,semi-private room,117000,114914,114914,paid
+VC00189,VH01172,J34.2,deviated nasal septum,septoplasty,2024-02-10,2024-02-11,1,general ward,66500,54057,54057,pending
+VC00190,VH01174,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2023-08-11,2023-08-13,2,private room,92300,87734,67734,paid
+VC00191,VH01177,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2025-09-07,2025-09-13,6,general ward,80700,49020,49020,paid
+VC00192,VH01178,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2025-07-06,2025-07-06,0,semi-private room,78300,71562,71562,paid
+VC00193,VH01197,H25.9,senile cataract,phacoemulsification with lens implant,2024-08-01,2024-08-03,2,general ward,35600,34052,34052,paid
+VC00194,VH01199,D25.9,uterine fibroid,laparoscopic myomectomy,2026-04-13,2026-04-16,3,private room,136900,131684,111684,paid
+VC00195,VH01202,J34.2,deviated nasal septum,septoplasty,2024-11-21,2024-11-23,2,general ward,51000,31474,31474,paid
+VC00196,VH01223,K63.5,colonic polyp,colonoscopy with polypectomy,2021-04-06,2021-04-08,2,semi-private room,28000,25956,25956,paid
+VC00197,VH01244,J34.2,deviated nasal septum,septoplasty,2022-06-15,2022-06-18,3,general ward,76700,59487,59487,paid
+VC00198,VH01244,J18.9,pneumonia,medical admission,2025-04-09,2025-04-15,6,general ward,65700,44764,44764,paid
+VC00199,VH01252,K35.8,acute appendicitis,laparoscopic appendicectomy,2026-04-03,2026-04-09,6,general ward,93400,75239,75239,paid
+VC00200,VH01255,J34.2,deviated nasal septum,septoplasty,2026-03-21,2026-03-25,4,general ward,50500,42403,42403,paid
+VC00201,VH01260,K63.5,colonic polyp,colonoscopy with polypectomy,2026-04-27,2026-04-28,1,private room,28100,24172,24172,paid
+VC00202,VH01267,J18.9,pneumonia,medical admission,2025-10-06,2025-10-11,5,general ward,54100,34278,34278,paid
+VC00203,VH01270,D25.9,uterine fibroid,laparoscopic myomectomy,2025-06-24,2025-06-26,2,general ward,109100,79692,79692,pending
+VC00204,VH01285,M23.2,meniscus tear,knee arthroscopy,2022-05-22,2022-05-23,1,general ward,83000,53308,53308,paid
+VC00205,VH01302,M23.2,meniscus tear,knee arthroscopy,2023-05-11,2023-05-13,2,private room,113600,97449,97449,paid
+VC00206,VH01307,H25.9,senile cataract,phacoemulsification with lens implant,2025-08-25,2025-08-25,0,general ward,45700,41840,21840,paid
+VC00207,VH01309,K63.5,colonic polyp,colonoscopy with polypectomy,2023-09-28,2023-10-02,4,semi-private room,20100,19020,9020,paid
+VC00208,VH01317,K80.2,gallstones,laparoscopic cholecystectomy,2026-06-30,2026-06-30,0,general ward,284900,195680,195680,paid
+VC00209,VH01317,K63.5,colonic polyp,colonoscopy with polypectomy,2024-12-04,2024-12-04,0,general ward,17300,13064,13064,paid
+VC00210,VH01322,H25.9,senile cataract,phacoemulsification with lens implant,2022-10-15,2022-10-18,3,general ward,47200,43916,43916,paid
+VC00211,VH01330,K40.9,inguinal hernia,laparoscopic hernia repair,2020-08-01,2020-08-04,3,private room,64600,55382,55382,paid
+VC00212,VH01335,K35.8,acute appendicitis,laparoscopic appendicectomy,2026-07-07,2026-07-07,0,semi-private room,74500,69913,69913,paid
+VC00213,VH01346,K35.8,acute appendicitis,laparoscopic appendicectomy,2024-01-10,2024-01-11,1,general ward,83300,68047,68047,paid
+VC00214,VH01360,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2026-02-14,2026-02-16,2,general ward,74600,50196,50196,paid
+VC00215,VH01361,H25.9,senile cataract,phacoemulsification with lens implant,2026-05-26,2026-05-27,1,general ward,50700,41416,41416,pending
+VC00216,VH01362,J18.9,pneumonia,medical admission,2025-10-02,2025-10-09,7,general ward,38100,36449,36449,paid
+VC00217,VH01362,K63.5,colonic polyp,colonoscopy with polypectomy,2022-01-15,2022-01-21,6,general ward,19600,17814,17814,paid
+VC00218,VH01369,D25.9,uterine fibroid,laparoscopic myomectomy,2024-09-09,2024-09-09,0,general ward,111600,78241,78241,paid
+VC00219,VH01372,K63.5,colonic polyp,colonoscopy with polypectomy,2024-03-21,2024-03-23,2,general ward,18500,15079,15079,paid
+VC00220,VH01391,K80.2,gallstones,laparoscopic cholecystectomy,2023-01-14,2023-01-15,1,general ward,99700,96468,96468,paid
+VC00221,VH01396,J34.2,deviated nasal septum,septoplasty,2026-03-08,2026-03-10,2,private room,67800,58375,58375,paid
+VC00222,VH01396,M23.2,meniscus tear,knee arthroscopy,2026-06-22,2026-06-28,6,private room,112300,96421,96421,paid
+VC00223,VH01400,J34.2,deviated nasal septum,septoplasty,2025-03-25,2025-03-26,1,general ward,64000,45646,45646,paid
+VC00224,VH01401,J34.2,deviated nasal septum,septoplasty,2022-09-04,2022-09-04,0,private room,70400,65607,65607,pending
+VC00225,VH01401,K63.5,colonic polyp,colonoscopy with polypectomy,2023-05-21,2023-05-21,0,private room,24200,23398,23398,paid
+VC00226,VH01402,M23.2,meniscus tear,knee arthroscopy,2025-11-14,2025-11-16,2,general ward,131300,118288,118288,declined
+VC00227,VH01411,K40.9,inguinal hernia,laparoscopic hernia repair,2026-02-22,2026-02-22,0,general ward,66400,40331,40331,paid
+VC00228,VH01414,D25.9,uterine fibroid,laparoscopic myomectomy,2025-09-25,2025-09-25,0,private room,159000,143673,123673,declined
+VC00229,VH01433,J34.2,deviated nasal septum,septoplasty,2024-12-05,2024-12-06,1,private room,56700,51931,31931,paid
+VC00230,VH01460,J18.9,pneumonia,medical admission,2023-07-27,2023-08-02,6,general ward,38000,24739,24739,paid
+VC00231,VH01460,K80.2,gallstones,laparoscopic cholecystectomy,2025-10-28,2025-10-30,2,general ward,148800,103788,103788,paid
+VC00232,VH01469,M23.2,meniscus tear,knee arthroscopy,2023-12-14,2023-12-14,0,private room,120100,116733,106733,declined
+VC00233,VH01480,K80.2,gallstones,laparoscopic cholecystectomy,2025-01-10,2025-01-14,4,semi-private room,93900,85122,85122,paid
+VC00234,VH01494,K35.8,acute appendicitis,laparoscopic appendicectomy,2021-09-05,2021-09-09,4,semi-private room,84600,77793,67793,paid
+VC00235,VH01505,K63.5,colonic polyp,colonoscopy with polypectomy,2023-07-30,2023-07-31,1,general ward,28800,19496,19496,paid
+VC00236,VH01505,M23.2,meniscus tear,knee arthroscopy,2024-06-15,2024-06-16,1,general ward,103300,66126,66126,paid
+VC00237,VH01523,D25.9,uterine fibroid,laparoscopic myomectomy,2023-09-08,2023-09-08,0,general ward,116900,72177,72177,paid
+VC00238,VH01554,H25.9,senile cataract,phacoemulsification with lens implant,2023-07-06,2023-07-09,3,private room,32200,27500,27500,pending
+VC00239,VH01557,H25.9,senile cataract,phacoemulsification with lens implant,2024-12-02,2024-12-03,1,semi-private room,41500,36876,36876,paid
+VC00240,VH01557,D25.9,uterine fibroid,laparoscopic myomectomy,2022-07-16,2022-07-20,4,semi-private room,80100,76342,76342,paid
+VC00241,VH01568,J18.9,pneumonia,medical admission,2026-04-11,2026-04-17,6,general ward,48700,33437,33437,paid
+VC00242,VH01569,J18.9,pneumonia,medical admission,2026-05-05,2026-05-10,5,general ward,31300,20079,20079,paid
+VC00243,VH01582,D25.9,uterine fibroid,laparoscopic myomectomy,2022-11-05,2022-11-06,1,semi-private room,105300,97523,87523,paid
+VC00244,VH01582,H25.9,senile cataract,phacoemulsification with lens implant,2022-09-18,2022-09-24,6,semi-private room,38900,33332,23332,paid
+VC00245,VH01587,K80.2,gallstones,laparoscopic cholecystectomy,2025-05-31,2025-06-06,6,general ward,124800,120791,120791,paid
+VC00246,VH01596,J18.9,pneumonia,medical admission,2026-06-16,2026-06-22,6,semi-private room,48400,43197,43197,paid
+VC00247,VH01600,D25.9,uterine fibroid,laparoscopic myomectomy,2026-05-20,2026-05-26,6,general ward,122700,119133,109133,pending
+VC00248,VH01601,K63.5,colonic polyp,colonoscopy with polypectomy,2025-12-17,2025-12-20,3,private room,27000,24847,14847,paid
+VC00249,VH01601,M23.2,meniscus tear,knee arthroscopy,2024-04-18,2024-04-24,6,private room,123300,109234,99234,paid
+VC00250,VH01602,H25.9,senile cataract,phacoemulsification with lens implant,2026-07-03,2026-07-05,2,private room,41300,39623,29623,paid
+VC00251,VH01608,M23.2,meniscus tear,knee arthroscopy,2025-06-14,2025-06-16,2,semi-private room,134200,122679,122679,paid
+VC00252,VH01614,J34.2,deviated nasal septum,septoplasty,2025-09-16,2025-09-20,4,general ward,71100,58880,58880,paid
+VC00253,VH01639,J34.2,deviated nasal septum,septoplasty,2025-02-24,2025-02-28,4,general ward,71500,64968,64968,paid
+VC00254,VH01641,D25.9,uterine fibroid,laparoscopic myomectomy,2026-05-05,2026-05-07,2,semi-private room,143300,129983,129983,paid
+VC00255,VH01645,M23.2,meniscus tear,knee arthroscopy,2024-02-18,2024-02-20,2,general ward,88500,59151,59151,paid
+VC00256,VH01652,K40.9,inguinal hernia,laparoscopic hernia repair,2022-07-15,2022-07-16,1,general ward,50400,34235,34235,paid
+VC00257,VH01654,J18.9,pneumonia,medical admission,2024-05-20,2024-05-28,8,private room,39400,35423,35423,paid
+VC00258,VH01657,J34.2,deviated nasal septum,septoplasty,2026-05-04,2026-05-04,0,semi-private room,49200,47922,47922,paid
+VC00259,VH01657,K63.5,colonic polyp,colonoscopy with polypectomy,2026-03-11,2026-03-15,4,semi-private room,29200,25441,25441,paid
+VC00260,VH01661,M23.2,meniscus tear,knee arthroscopy,2021-04-03,2021-04-07,4,semi-private room,132400,121441,101441,declined
+VC00261,VH01667,K40.9,inguinal hernia,laparoscopic hernia repair,2020-10-22,2020-10-24,2,private room,81900,79695,79695,paid
+VC00262,VH01670,H25.9,senile cataract,phacoemulsification with lens implant,2026-01-13,2026-01-13,0,private room,36600,32299,22299,pending
+VC00263,VH01673,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2024-07-01,2024-07-01,0,semi-private room,62500,59107,59107,paid
+VC00264,VH01685,M23.2,meniscus tear,knee arthroscopy,2026-02-12,2026-02-13,1,general ward,121700,89700,89700,paid
+VC00265,VH01692,K40.9,inguinal hernia,laparoscopic hernia repair,2022-04-25,2022-04-26,1,general ward,79700,64689,64689,paid
+VC00266,VH01702,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2025-08-10,2025-08-12,2,semi-private room,79800,73872,63872,pending
+VC00267,VH01727,J34.2,deviated nasal septum,septoplasty,2024-11-24,2024-11-25,1,private room,59600,56768,56768,declined
+VC00268,VH01738,H25.9,senile cataract,phacoemulsification with lens implant,2024-06-09,2024-06-09,0,semi-private room,40300,34264,24264,paid
+VC00269,VH01742,K80.2,gallstones,laparoscopic cholecystectomy,2024-03-27,2024-03-28,1,private room,111600,105442,105442,paid
+VC00270,VH01751,J18.9,pneumonia,medical admission,2025-07-04,2025-07-10,6,semi-private room,51400,43854,43854,paid
+VC00271,VH01756,D25.9,uterine fibroid,laparoscopic myomectomy,2026-02-14,2026-02-16,2,semi-private room,139700,127688,127688,paid
+VC00272,VH01780,K40.9,inguinal hernia,laparoscopic hernia repair,2022-11-12,2022-11-12,0,general ward,86900,52209,52209,paid
+VC00273,VH01812,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2026-06-23,2026-06-26,3,private room,70100,61259,51259,paid
+VC00274,VH01822,J34.2,deviated nasal septum,septoplasty,2025-09-17,2025-09-17,0,general ward,66400,51080,51080,paid
+VC00275,VH01824,J34.2,deviated nasal septum,septoplasty,2025-08-31,2025-09-06,6,general ward,64300,40127,40127,paid
+VC00276,VH01840,J18.9,pneumonia,medical admission,2025-07-12,2025-07-17,5,private room,54200,53116,53116,paid
+VC00277,VH01883,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2026-06-26,2026-06-26,0,general ward,76800,66627,56627,declined
+VC00278,VH01883,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2026-06-26,2026-06-27,1,general ward,89000,80529,70529,paid
+VC00279,VH01887,K35.8,acute appendicitis,laparoscopic appendicectomy,2025-08-02,2025-08-02,0,general ward,83400,60414,60414,paid
+VC00280,VH01903,H25.9,senile cataract,phacoemulsification with lens implant,2024-08-14,2024-08-15,1,general ward,44900,37526,37526,declined
+VC00281,VH01908,J18.9,pneumonia,medical admission,2025-05-14,2025-05-18,4,general ward,27600,18917,18917,paid
+VC00282,VH01908,H25.9,senile cataract,phacoemulsification with lens implant,2025-07-06,2025-07-07,1,general ward,51500,31506,31506,paid
+VC00283,VH01915,K80.2,gallstones,laparoscopic cholecystectomy,2025-02-02,2025-02-04,2,general ward,127700,100525,100525,pending
+VC00284,VH01920,H25.9,senile cataract,phacoemulsification with lens implant,2021-11-19,2021-11-21,2,private room,45900,40924,40924,paid
+VC00285,VH01922,J34.2,deviated nasal septum,septoplasty,2025-07-10,2025-07-12,2,general ward,71600,58233,58233,pending
+VC00286,VH01922,K35.8,acute appendicitis,laparoscopic appendicectomy,2023-01-12,2023-01-15,3,general ward,76200,57108,57108,paid
+VC00287,VH01924,H25.9,senile cataract,phacoemulsification with lens implant,2026-04-14,2026-04-18,4,semi-private room,34800,33113,33113,paid
+VC00288,VH01924,K40.9,inguinal hernia,laparoscopic hernia repair,2025-05-01,2025-05-03,2,semi-private room,87200,76137,76137,paid
+VC00289,VH01928,K63.5,colonic polyp,colonoscopy with polypectomy,2026-02-10,2026-02-13,3,semi-private room,28700,26976,26976,paid
+VC00290,VH01930,H25.9,senile cataract,phacoemulsification with lens implant,2022-06-07,2022-06-08,1,private room,48100,44518,34518,paid
+VC00291,VH01953,K63.5,colonic polyp,colonoscopy with polypectomy,2023-01-24,2023-01-24,0,general ward,16900,10608,10608,paid
+VC00292,VH01971,D25.9,uterine fibroid,laparoscopic myomectomy,2020-03-06,2020-03-09,3,private room,96100,92238,92238,paid
+VC00293,VH01981,K80.2,gallstones,laparoscopic cholecystectomy,2025-10-22,2025-10-28,6,semi-private room,109900,107639,107639,declined
+VC00294,VH01981,K40.9,inguinal hernia,laparoscopic hernia repair,2025-06-13,2025-06-13,0,semi-private room,53800,47689,47689,paid
+VC00295,VH01984,K63.5,colonic polyp,colonoscopy with polypectomy,2022-01-07,2022-01-08,1,general ward,30500,20288,20288,paid
+VC00296,VH01989,J34.2,deviated nasal septum,septoplasty,2026-05-31,2026-06-01,1,semi-private room,52000,49757,39757,paid
+VC00297,VH02001,J18.9,pneumonia,medical admission,2026-06-28,2026-07-03,5,semi-private room,28200,27759,27759,paid
+VC00298,VH02002,K40.9,inguinal hernia,laparoscopic hernia repair,2023-08-11,2023-08-11,0,semi-private room,87800,79274,59274,paid
+VC00299,VH02014,K63.5,colonic polyp,colonoscopy with polypectomy,2026-03-29,2026-04-04,6,semi-private room,17600,15185,15185,paid
+VC00300,VH02015,J34.2,deviated nasal septum,septoplasty,2026-06-26,2026-06-26,0,general ward,59000,49755,49755,paid
+VC00301,VH02018,K35.8,acute appendicitis,laparoscopic appendicectomy,2025-10-30,2025-11-02,3,general ward,97600,62997,62997,declined
+VC00302,VH02019,H25.9,senile cataract,phacoemulsification with lens implant,2022-10-08,2022-10-09,1,semi-private room,128000,112179,92179,paid
+VC00303,VH02021,D25.9,uterine fibroid,laparoscopic myomectomy,2024-02-14,2024-02-15,1,private room,109000,105731,95731,paid
+VC00304,VH02036,H25.9,senile cataract,phacoemulsification with lens implant,2024-04-20,2024-04-21,1,general ward,45600,35942,35942,paid
+VC00305,VH02037,K80.2,gallstones,laparoscopic cholecystectomy,2023-11-11,2023-11-17,6,general ward,94700,74555,74555,paid
+VC00306,VH02037,J34.2,deviated nasal septum,septoplasty,2023-05-20,2023-05-26,6,general ward,70900,43919,43919,paid
+VC00307,VH02038,K35.8,acute appendicitis,laparoscopic appendicectomy,2026-04-27,2026-05-03,6,semi-private room,89900,88128,88128,paid
+VC00308,VH02039,K63.5,colonic polyp,colonoscopy with polypectomy,2024-04-30,2024-05-04,4,general ward,33600,33236,13236,paid
+VC00309,VH02041,J34.2,deviated nasal septum,septoplasty,2026-02-02,2026-02-03,1,general ward,65400,60249,40249,paid
+VC00310,VH02046,J34.2,deviated nasal septum,septoplasty,2023-02-20,2023-02-26,6,general ward,46000,35239,35239,paid
+VC00311,VH02053,K40.9,inguinal hernia,laparoscopic hernia repair,2020-02-07,2020-02-10,3,private room,79700,76112,76112,paid
+VC00312,VH02070,K80.2,gallstones,laparoscopic cholecystectomy,2025-12-28,2025-12-30,2,general ward,133100,97424,97424,paid
+VC00313,VH02095,D25.9,uterine fibroid,laparoscopic myomectomy,2025-10-02,2025-10-02,0,private room,134900,127803,127803,paid
+VC00314,VH02119,K40.9,inguinal hernia,laparoscopic hernia repair,2026-05-06,2026-05-07,1,private room,52800,47600,27600,paid
+VC00315,VH02120,J34.2,deviated nasal septum,septoplasty,2025-10-31,2025-11-01,1,general ward,76000,66705,56705,paid
+VC00316,VH02125,K35.8,acute appendicitis,laparoscopic appendicectomy,2026-03-20,2026-03-21,1,general ward,74600,46717,46717,paid
+VC00317,VH02148,J18.9,pneumonia,medical admission,2026-06-29,2026-07-05,6,general ward,29500,27395,27395,paid
+VC00318,VH02154,K40.9,inguinal hernia,laparoscopic hernia repair,2021-12-16,2021-12-17,1,semi-private room,156500,135810,135810,pending
+VC00319,VH02156,K40.9,inguinal hernia,laparoscopic hernia repair,2023-03-25,2023-03-29,4,private room,83400,75291,75291,paid
+VC00320,VH02158,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2024-08-16,2024-08-22,6,general ward,83900,60823,60823,paid
+VC00321,VH02175,M23.2,meniscus tear,knee arthroscopy,2026-06-28,2026-06-30,2,semi-private room,131100,120634,110634,paid
+VC00322,VH02203,D25.9,uterine fibroid,laparoscopic myomectomy,2026-04-22,2026-04-25,3,semi-private room,123100,119434,119434,paid
+VC00323,VH02208,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2026-07-03,2026-07-07,4,semi-private room,78800,71068,71068,pending
+VC00324,VH02209,J18.9,pneumonia,medical admission,2022-01-05,2022-01-09,4,general ward,47300,29693,29693,paid
+VC00325,VH02217,M23.2,meniscus tear,knee arthroscopy,2023-11-05,2023-11-06,1,semi-private room,83000,80210,80210,paid
+VC00326,VH02218,M23.2,meniscus tear,knee arthroscopy,2025-08-28,2025-08-30,2,semi-private room,99800,95619,95619,paid
+VC00327,VH02219,K35.8,acute appendicitis,laparoscopic appendicectomy,2020-11-25,2020-12-01,6,semi-private room,105800,96990,76990,paid
+VC00328,VH02219,J34.2,deviated nasal septum,septoplasty,2023-07-25,2023-07-28,3,semi-private room,67100,59737,39737,paid
+VC00329,VH02223,J18.9,pneumonia,medical admission,2024-02-23,2024-02-26,3,private room,38000,34123,24123,paid
+VC00330,VH02226,M23.2,meniscus tear,knee arthroscopy,2024-04-08,2024-04-14,6,general ward,133700,131603,121603,pending
+VC00331,VH02228,K40.9,inguinal hernia,laparoscopic hernia repair,2025-11-18,2025-11-24,6,semi-private room,60100,55231,45231,paid
+VC00332,VH02228,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2025-05-12,2025-05-13,1,semi-private room,89000,76426,66426,paid
+VC00333,VH02239,J18.9,pneumonia,medical admission,2026-03-12,2026-03-15,3,general ward,35800,22549,22549,paid
+VC00334,VH02240,K35.8,acute appendicitis,laparoscopic appendicectomy,2025-07-21,2025-07-23,2,semi-private room,85600,78572,68572,paid
+VC00335,VH02244,H25.9,senile cataract,phacoemulsification with lens implant,2026-06-11,2026-06-12,1,semi-private room,52600,51545,41545,paid
+VC00336,VH02249,H25.9,senile cataract,phacoemulsification with lens implant,2022-05-18,2022-05-21,3,semi-private room,48700,41724,41724,paid
+VC00337,VH02257,K35.8,acute appendicitis,laparoscopic appendicectomy,2023-06-01,2023-06-03,2,general ward,85400,63922,63922,pending
+VC00338,VH02267,D25.9,uterine fibroid,laparoscopic myomectomy,2020-06-21,2020-06-21,0,private room,109300,102320,102320,paid
+VC00339,VH02273,N20.0,kidney stone,ureteroscopy with laser lithotripsy,2026-04-08,2026-04-10,2,general ward,71100,44286,44286,paid
+VC00340,VH02276,D25.9,uterine fibroid,laparoscopic myomectomy,2025-06-16,2025-06-17,1,general ward,111000,82626,82626,paid

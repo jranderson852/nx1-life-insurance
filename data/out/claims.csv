@@ -1,301 +1,301 @@
 claim_id,policy_id,claim_type,diagnosis_code,diagnosis_description,claim_amount,status,event_date,filed_date
-CL00001,P0000048,death,C34.9,lung cancer,150000,pending,2026-01-31,2026-03-07
-CL00002,P0000049,death,C34.9,lung cancer,30000,paid,2026-06-08,2026-07-24
-CL00003,P0000182,death,I21.0,acute myocardial infarction,200000,paid,2025-01-17,2025-02-17
-CL00004,P0000188,death,C22.0,liver cancer,200000,paid,2024-11-18,2024-12-01
-CL00005,P0000242,death,C22.0,liver cancer,100000,pending,2025-08-23,2025-09-06
-CL00006,P0000483,death,C34.9,lung cancer,550000,paid,2023-07-19,2023-07-28
-CL00007,P0000606,death,I21.0,acute myocardial infarction,100000,paid,2024-04-05,2024-04-11
-CL00008,P0000666,death,X59,accidental injury,110000,pending,2025-01-23,2025-03-14
-CL00009,P0000732,death,C34.9,lung cancer,150000,paid,2025-12-25,2026-01-24
-CL00010,P0000829,death,X59,accidental injury,300000,paid,2023-08-04,2023-09-05
-CL00011,P0000959,death,I21.0,acute myocardial infarction,600000,pending,2024-05-05,2024-06-24
-CL00012,P0000978,death,X59,accidental injury,200000,paid,2025-04-25,2025-05-02
-CL00013,P0000998,death,I63.9,cerebral infarction,700000,paid,2024-03-16,2024-04-07
-CL00014,P0001007,death,X59,accidental injury,250000,paid,2024-10-17,2024-11-01
-CL00015,P0001088,death,I63.9,cerebral infarction,120000,paid,2024-04-02,2024-05-24
-CL00016,P0001118,death,I63.9,cerebral infarction,300000,paid,2023-11-18,2023-12-20
-CL00017,P0001136,death,I21.0,acute myocardial infarction,210000,pending,2026-01-04,2026-01-30
-CL00018,P0001193,death,I63.9,cerebral infarction,300000,paid,2023-01-28,2023-03-05
-CL00019,P0001210,death,I21.0,acute myocardial infarction,400000,declined,2025-05-22,2025-06-08
-CL00020,P0001213,death,X59,accidental injury,600000,declined,2023-05-28,2023-06-24
-CL00021,P0001250,death,C22.0,liver cancer,280000,paid,2025-05-12,2025-06-22
-CL00022,P0001271,death,I21.0,acute myocardial infarction,420000,paid,2024-06-25,2024-07-24
-CL00023,P0001341,death,C22.0,liver cancer,600000,paid,2025-04-13,2025-05-27
-CL00024,P0001375,death,C22.0,liver cancer,200000,paid,2024-12-31,2025-02-26
-CL00025,P0001377,death,C34.9,lung cancer,210000,paid,2024-04-01,2024-05-18
-CL00026,P0001512,death,I21.0,acute myocardial infarction,350000,paid,2024-12-14,2025-01-17
-CL00027,P0001534,death,I63.9,cerebral infarction,180000,paid,2024-03-07,2024-04-02
-CL00028,P0001538,death,I21.0,acute myocardial infarction,420000,pending,2023-06-23,2023-07-19
-CL00029,P0001646,death,C34.9,lung cancer,120000,paid,2023-07-04,2023-08-19
-CL00030,P0001647,death,I63.9,cerebral infarction,200000,paid,2024-04-11,2024-04-24
-CL00031,P0001701,death,C34.9,lung cancer,280000,paid,2024-03-25,2024-05-09
-CL00032,P0001754,death,I21.0,acute myocardial infarction,600000,pending,2023-01-27,2023-02-06
-CL00033,P0001852,death,I63.9,cerebral infarction,1200000,paid,2024-10-23,2024-11-29
-CL00034,P0001930,death,I63.9,cerebral infarction,150000,paid,2025-05-15,2025-06-21
-CL00035,P0001973,death,I63.9,cerebral infarction,260000,paid,2024-05-16,2024-07-10
-CL00036,P0002047,death,X59,accidental injury,700000,paid,2025-09-14,2025-11-04
-CL00037,P0002147,death,I63.9,cerebral infarction,1200000,pending,2024-03-05,2024-03-16
-CL00038,P0002159,death,C22.0,liver cancer,120000,paid,2025-03-31,2025-04-23
-CL00039,P0002162,death,C34.9,lung cancer,100000,paid,2025-09-28,2025-11-08
-CL00040,P0002218,death,C22.0,liver cancer,120000,paid,2026-04-28,2026-05-27
-CL00041,P0002248,death,X59,accidental injury,200000,paid,2023-10-09,2023-10-31
-CL00042,P0002252,death,I21.0,acute myocardial infarction,150000,paid,2025-12-04,2025-12-16
-CL00043,P0002254,death,X59,accidental injury,180000,paid,2026-06-09,2026-08-06
-CL00044,P0002282,death,X59,accidental injury,350000,paid,2025-12-30,2026-01-06
-CL00045,P0002457,death,X59,accidental injury,650000,paid,2025-07-31,2025-08-31
-CL00046,P0002467,death,I63.9,cerebral infarction,450000,paid,2023-01-10,2023-02-27
-CL00047,P0002593,death,C22.0,liver cancer,400000,paid,2025-01-27,2025-03-05
-CL00048,P0002624,death,I21.0,acute myocardial infarction,650000,pending,2025-06-13,2025-07-14
-CL00049,P0002677,death,C22.0,liver cancer,610000,pending,2023-04-18,2023-04-26
-CL00050,P0002703,death,C22.0,liver cancer,100000,paid,2026-01-04,2026-01-29
-CL00051,P0002748,death,C22.0,liver cancer,280000,declined,2024-05-12,2024-05-17
-CL00052,P0002776,death,X59,accidental injury,100000,pending,2023-09-19,2023-10-27
-CL00053,P0003029,death,I21.0,acute myocardial infarction,200000,pending,2025-11-16,2025-12-24
-CL00054,P0003081,death,I63.9,cerebral infarction,160000,paid,2023-10-07,2023-11-04
-CL00055,P0003163,death,I63.9,cerebral infarction,400000,pending,2024-04-19,2024-05-20
-CL00056,P0003302,death,C22.0,liver cancer,300000,paid,2023-08-08,2023-10-04
-CL00057,P0003378,death,I63.9,cerebral infarction,300000,paid,2024-05-12,2024-06-03
-CL00058,P0003380,death,C34.9,lung cancer,520000,paid,2023-09-19,2023-11-10
-CL00059,P0003498,death,I21.0,acute myocardial infarction,120000,paid,2026-04-30,2026-06-14
-CL00060,P0003500,death,C34.9,lung cancer,220000,paid,2023-07-18,2023-08-06
-CL00061,P0003506,death,I63.9,cerebral infarction,620000,paid,2025-03-29,2025-05-19
-CL00062,P0003547,death,C22.0,liver cancer,350000,paid,2024-03-06,2024-05-04
-CL00063,P0003808,death,I63.9,cerebral infarction,400000,paid,2023-06-21,2023-08-09
-CL00064,P0003821,death,I21.0,acute myocardial infarction,150000,pending,2024-12-02,2025-01-23
-CL00065,P0004084,death,C22.0,liver cancer,70000,paid,2024-08-31,2024-10-01
-CL00066,P0004148,death,C34.9,lung cancer,720000,paid,2023-11-05,2023-11-15
-CL00067,P0004178,death,C34.9,lung cancer,100000,paid,2023-02-09,2023-03-09
-CL00068,P0004215,death,C34.9,lung cancer,250000,pending,2023-03-22,2023-04-23
-CL00069,P0004279,death,X59,accidental injury,120000,pending,2023-10-29,2023-12-21
-CL00070,P0004300,death,X59,accidental injury,200000,paid,2024-06-30,2024-07-28
-CL00071,P0004302,death,X59,accidental injury,130000,paid,2025-05-31,2025-06-30
-CL00072,P0004341,death,C22.0,liver cancer,600000,paid,2025-03-10,2025-04-01
-CL00073,P0004391,death,X59,accidental injury,600000,paid,2024-11-21,2025-01-19
-CL00074,P0004408,death,I21.0,acute myocardial infarction,100000,pending,2024-10-20,2024-12-11
-CL00075,P0004499,death,X59,accidental injury,120000,paid,2024-11-08,2024-12-20
-CL00076,P0004605,death,C22.0,liver cancer,700000,paid,2025-04-15,2025-05-18
-CL00077,P0004746,death,C34.9,lung cancer,200000,paid,2024-02-10,2024-03-20
-CL00078,P0004776,death,I21.0,acute myocardial infarction,600000,paid,2024-01-22,2024-02-20
-CL00079,P0004797,death,I63.9,cerebral infarction,260000,pending,2025-04-12,2025-06-11
-CL00080,P0004829,death,C34.9,lung cancer,100000,declined,2025-08-13,2025-08-23
-CL00081,P0004854,death,I21.0,acute myocardial infarction,600000,paid,2023-12-26,2024-01-28
-CL00082,P0004913,death,I21.0,acute myocardial infarction,200000,paid,2025-07-07,2025-08-27
-CL00083,P0004918,death,X59,accidental injury,700000,paid,2024-06-17,2024-08-16
-CL00084,P0005045,death,C22.0,liver cancer,450000,declined,2024-04-08,2024-04-28
-CL00085,P0005047,death,C22.0,liver cancer,500000,pending,2024-03-18,2024-04-18
-CL00086,P0005103,death,C22.0,liver cancer,750000,paid,2026-04-21,2026-05-27
-CL00087,P0005140,death,C22.0,liver cancer,600000,pending,2023-10-28,2023-11-27
-CL00088,P0005211,death,C22.0,liver cancer,100000,paid,2024-12-16,2025-02-07
-CL00089,P0005316,death,X59,accidental injury,150000,paid,2025-03-26,2025-04-23
-CL00090,P0005392,death,I21.0,acute myocardial infarction,350000,paid,2023-06-07,2023-06-17
-CL00091,P0005545,death,X59,accidental injury,250000,paid,2023-06-10,2023-08-01
-CL00092,P0005578,death,X59,accidental injury,200000,paid,2026-04-09,2026-05-12
-CL00093,P0005623,death,I63.9,cerebral infarction,100000,pending,2025-05-08,2025-07-03
-CL00094,P0005754,death,C34.9,lung cancer,100000,paid,2023-05-20,2023-07-01
-CL00095,P0005780,death,C34.9,lung cancer,400000,paid,2023-01-11,2023-02-22
-CL00096,P0005928,death,I21.0,acute myocardial infarction,260000,paid,2025-01-30,2025-03-29
-CL00097,P0005951,death,X59,accidental injury,100000,declined,2025-09-13,2025-10-09
-CL00098,P0006027,death,I63.9,cerebral infarction,620000,paid,2025-03-20,2025-05-09
-CL00099,P0006137,death,I63.9,cerebral infarction,180000,paid,2025-11-01,2025-11-18
-CL00100,P0006159,death,I21.0,acute myocardial infarction,200000,paid,2023-10-15,2023-10-29
-CL00101,P0006167,death,C34.9,lung cancer,170000,declined,2026-01-09,2026-01-14
-CL00102,P0006244,death,I21.0,acute myocardial infarction,600000,paid,2023-03-25,2023-04-10
-CL00103,P0006309,death,C22.0,liver cancer,350000,paid,2024-11-08,2024-12-03
-CL00104,P0006321,death,C34.9,lung cancer,300000,paid,2024-01-13,2024-01-26
-CL00105,P0006371,death,I63.9,cerebral infarction,120000,pending,2023-05-24,2023-07-05
-CL00106,P0006385,death,C34.9,lung cancer,400000,paid,2025-01-17,2025-02-25
-CL00107,P0006468,death,I21.0,acute myocardial infarction,750000,pending,2023-03-02,2023-03-16
-CL00108,P0006502,death,X59,accidental injury,350000,paid,2025-04-01,2025-04-09
-CL00109,P0006541,death,I63.9,cerebral infarction,120000,pending,2024-11-24,2024-12-10
-CL00110,P0006684,death,I63.9,cerebral infarction,800000,paid,2024-10-02,2024-10-27
-CL00111,P0006783,death,I63.9,cerebral infarction,520000,paid,2025-11-06,2025-11-22
-CL00112,P0006856,death,C34.9,lung cancer,120000,paid,2024-06-16,2024-06-24
-CL00113,P0006860,death,I21.0,acute myocardial infarction,200000,paid,2023-02-23,2023-04-05
-CL00114,P0006929,death,I63.9,cerebral infarction,1200000,declined,2025-01-30,2025-02-04
-CL00115,P0006987,death,X59,accidental injury,140000,paid,2025-09-19,2025-10-07
-CL00116,P0006994,death,I21.0,acute myocardial infarction,900000,paid,2025-01-21,2025-02-21
-CL00117,P0007003,death,I21.0,acute myocardial infarction,360000,paid,2023-03-25,2023-04-25
-CL00118,P0007117,death,C34.9,lung cancer,600000,paid,2025-01-17,2025-03-12
-CL00119,P0007156,death,C22.0,liver cancer,650000,paid,2024-06-17,2024-06-23
-CL00120,P0007162,death,I63.9,cerebral infarction,400000,paid,2025-05-18,2025-06-05
-CL00121,P0007173,death,I21.0,acute myocardial infarction,400000,paid,2023-07-25,2023-09-12
-CL00122,P0007214,death,I21.0,acute myocardial infarction,350000,declined,2026-02-06,2026-03-05
-CL00123,P0007261,death,C34.9,lung cancer,200000,paid,2025-01-01,2025-02-21
-CL00124,P0007291,death,I21.0,acute myocardial infarction,900000,paid,2023-06-17,2023-07-04
-CL00125,P0007330,death,X59,accidental injury,450000,paid,2023-06-24,2023-07-07
-CL00126,P0007331,death,C22.0,liver cancer,150000,paid,2023-11-20,2023-12-18
-CL00127,P0007395,death,C22.0,liver cancer,200000,paid,2023-12-27,2024-01-17
-CL00128,P0007596,death,I21.0,acute myocardial infarction,100000,paid,2024-02-27,2024-04-07
-CL00129,P0007650,death,X59,accidental injury,260000,declined,2025-03-25,2025-04-08
-CL00130,P0007759,death,I63.9,cerebral infarction,120000,paid,2025-06-15,2025-06-20
-CL00131,P0007766,death,C22.0,liver cancer,250000,paid,2023-06-15,2023-07-11
-CL00132,P0007799,death,X59,accidental injury,200000,paid,2025-01-01,2025-01-31
-CL00133,P0007818,death,I63.9,cerebral infarction,120000,paid,2025-11-18,2025-12-12
-CL00134,P0007884,death,C22.0,liver cancer,200000,paid,2025-04-09,2025-05-12
-CL00135,P0007930,death,I21.0,acute myocardial infarction,350000,paid,2024-06-13,2024-07-15
-CL00136,P0007991,death,C22.0,liver cancer,950000,declined,2023-07-05,2023-09-02
-CL00137,P0008169,death,C34.9,lung cancer,400000,paid,2026-01-25,2026-03-24
-CL00138,P0008293,death,I21.0,acute myocardial infarction,400000,pending,2025-03-08,2025-04-29
-CL00139,P0008339,death,X59,accidental injury,750000,declined,2026-04-19,2026-06-01
-CL00140,P0008362,death,X59,accidental injury,150000,pending,2024-01-01,2024-01-10
-CL00141,P0008395,death,I63.9,cerebral infarction,500000,paid,2024-11-21,2025-01-05
-CL00142,P0008467,death,C34.9,lung cancer,100000,paid,2023-05-28,2023-07-25
-CL00143,P0008480,death,C22.0,liver cancer,40000,paid,2026-06-15,2026-07-04
-CL00144,P0008482,death,X59,accidental injury,140000,paid,2025-03-14,2025-05-02
-CL00145,P0008494,death,I21.0,acute myocardial infarction,160000,pending,2025-07-21,2025-09-04
-CL00146,P0008518,death,C22.0,liver cancer,70000,paid,2025-10-17,2025-11-29
-CL00147,P0008535,death,X59,accidental injury,120000,pending,2025-01-03,2025-02-13
-CL00148,P0008593,death,C34.9,lung cancer,400000,paid,2026-04-19,2026-04-24
-CL00149,P0008668,death,C34.9,lung cancer,250000,paid,2024-07-04,2024-07-31
-CL00150,P0008804,death,C22.0,liver cancer,600000,paid,2024-11-18,2024-12-08
-CL00151,P0008863,death,C34.9,lung cancer,100000,paid,2025-06-12,2025-07-17
-CL00152,P0008864,death,I21.0,acute myocardial infarction,20000,paid,2026-05-14,2026-06-11
-CL00153,P0008915,death,I63.9,cerebral infarction,650000,pending,2026-04-22,2026-05-21
-CL00154,P0008930,death,X59,accidental injury,200000,declined,2025-12-12,2026-02-03
-CL00155,P0009043,death,C22.0,liver cancer,40000,paid,2023-08-11,2023-09-12
-CL00156,P0009069,death,C22.0,liver cancer,100000,paid,2025-06-13,2025-07-09
-CL00157,P0009094,death,I63.9,cerebral infarction,200000,paid,2024-09-05,2024-11-01
-CL00158,P0009148,death,I63.9,cerebral infarction,700000,paid,2026-01-28,2026-03-18
-CL00159,P0009189,death,C34.9,lung cancer,750000,pending,2025-10-19,2025-11-01
-CL00160,P0009196,death,C22.0,liver cancer,350000,paid,2023-11-03,2023-12-29
-CL00161,P0009204,death,X59,accidental injury,600000,paid,2024-11-17,2025-01-06
-CL00162,P0009221,death,I63.9,cerebral infarction,520000,paid,2024-04-01,2024-05-03
-CL00163,P0009237,death,X59,accidental injury,40000,paid,2025-11-10,2025-12-23
-CL00164,P0009289,death,C22.0,liver cancer,300000,paid,2024-05-26,2024-06-10
-CL00165,P0009312,death,C34.9,lung cancer,250000,paid,2026-05-07,2026-06-11
-CL00166,P0009321,death,C34.9,lung cancer,270000,paid,2026-06-18,2026-07-02
-CL00167,P0009348,death,C34.9,lung cancer,100000,paid,2024-06-18,2024-06-28
-CL00168,P0009395,death,I63.9,cerebral infarction,150000,paid,2025-09-26,2025-10-02
-CL00169,P0009408,death,C34.9,lung cancer,50000,paid,2026-02-22,2026-04-19
-CL00170,P0009446,death,I63.9,cerebral infarction,100000,paid,2025-04-27,2025-05-05
-CL00171,P0009533,death,I21.0,acute myocardial infarction,650000,paid,2025-05-16,2025-07-02
-CL00172,P0009671,death,I21.0,acute myocardial infarction,650000,declined,2024-09-21,2024-11-13
-CL00173,P0009759,death,X59,accidental injury,550000,paid,2025-12-28,2026-01-02
-CL00174,P0009798,death,I21.0,acute myocardial infarction,80000,declined,2023-04-14,2023-05-09
-CL00175,P0009961,death,X59,accidental injury,270000,pending,2023-04-13,2023-04-21
-CL00176,P0010059,death,C34.9,lung cancer,100000,declined,2024-06-11,2024-07-14
-CL00177,P0010075,death,C34.9,lung cancer,180000,paid,2025-03-03,2025-04-07
-CL00178,P0010109,death,X59,accidental injury,750000,declined,2026-05-20,2026-06-24
-CL00179,P0010157,death,C22.0,liver cancer,120000,paid,2025-04-30,2025-06-27
-CL00180,P0010206,death,I63.9,cerebral infarction,120000,paid,2023-04-12,2023-05-15
-CL00181,P0010262,death,C22.0,liver cancer,900000,paid,2025-12-30,2026-02-01
-CL00182,P0010305,death,C34.9,lung cancer,700000,paid,2023-10-10,2023-12-06
-CL00183,P0010310,death,C34.9,lung cancer,300000,paid,2023-07-05,2023-08-16
-CL00184,P0010341,death,C22.0,liver cancer,130000,paid,2025-04-17,2025-05-11
-CL00185,P0010367,death,C34.9,lung cancer,750000,paid,2024-03-03,2024-04-09
-CL00186,P0010377,death,X59,accidental injury,900000,paid,2024-08-26,2024-09-06
-CL00187,P0010403,death,I21.0,acute myocardial infarction,180000,paid,2023-01-25,2023-03-16
-CL00188,P0010411,death,I21.0,acute myocardial infarction,200000,pending,2025-07-17,2025-09-13
-CL00189,P0010434,death,C34.9,lung cancer,220000,paid,2026-01-20,2026-02-19
-CL00190,P0010453,death,I21.0,acute myocardial infarction,750000,pending,2025-11-03,2025-11-21
-CL00191,P0010485,death,I63.9,cerebral infarction,130000,paid,2024-09-29,2024-11-27
-CL00192,P0010507,death,I63.9,cerebral infarction,520000,paid,2025-12-03,2026-01-25
-CL00193,P0010549,death,I21.0,acute myocardial infarction,700000,paid,2025-04-05,2025-05-22
-CL00194,P0010597,death,C22.0,liver cancer,500000,pending,2025-09-11,2025-09-16
-CL00195,P0010600,death,C22.0,liver cancer,700000,paid,2023-05-04,2023-06-01
-CL00196,P0010681,death,I21.0,acute myocardial infarction,250000,paid,2024-08-17,2024-09-24
-CL00197,P0010740,death,C22.0,liver cancer,760000,paid,2023-05-30,2023-07-29
-CL00198,P0010749,death,C22.0,liver cancer,260000,paid,2025-10-14,2025-11-22
-CL00199,P0010867,death,I63.9,cerebral infarction,110000,pending,2024-12-22,2024-12-27
-CL00200,P0010877,death,I21.0,acute myocardial infarction,500000,paid,2026-03-15,2026-04-24
-CL00201,P0010913,death,I63.9,cerebral infarction,130000,paid,2026-03-11,2026-04-06
-CL00202,P0010953,death,I63.9,cerebral infarction,100000,pending,2024-07-09,2024-07-17
-CL00203,P0010981,death,X59,accidental injury,180000,paid,2023-05-06,2023-07-01
-CL00204,P0010987,death,C22.0,liver cancer,550000,pending,2025-07-03,2025-08-02
-CL00205,P0011032,death,C34.9,lung cancer,650000,paid,2024-01-01,2024-01-08
-CL00206,P0011096,death,X59,accidental injury,120000,paid,2024-08-08,2024-08-27
-CL00207,P0011144,death,C22.0,liver cancer,300000,paid,2023-02-22,2023-04-01
-CL00208,P0011466,death,C22.0,liver cancer,20000,paid,2024-03-17,2024-04-17
-CL00209,P0011467,total permanent disability,G81.9,hemiplegia,482911,pending,2024-12-27,2025-01-21
-CL00210,P0003271,critical illness,C61,prostate cancer,138143,pending,2023-07-26,2023-08-08
-CL00211,P0003606,critical illness,I63.9,stroke,39057,paid,2024-08-28,2024-09-19
-CL00212,P0004611,critical illness,C61,prostate cancer,326037,pending,2025-01-27,2025-02-01
-CL00213,P0011105,critical illness,I63.9,stroke,165516,pending,2023-11-27,2023-12-20
-CL00214,P0000186,total permanent disability,H54.0,"blindness, both eyes",158627,paid,2024-11-07,2024-12-03
-CL00215,P0008764,total permanent disability,G81.9,hemiplegia,32968,pending,2025-12-23,2026-01-05
-CL00216,P0003926,critical illness,I63.9,stroke,51241,pending,2026-02-21,2026-03-06
-CL00217,P0002456,critical illness,C91.0,acute leukaemia,116724,paid,2024-12-16,2025-02-07
-CL00218,P0000960,total permanent disability,H54.0,"blindness, both eyes",36850,paid,2025-05-13,2025-06-09
-CL00219,P0008389,total permanent disability,S14.1,spinal cord injury,109736,paid,2025-05-16,2025-05-29
-CL00220,P0000224,total permanent disability,H54.0,"blindness, both eyes",446519,paid,2026-05-24,2026-06-26
-CL00221,P0002337,critical illness,N18.5,kidney failure,134544,paid,2025-11-29,2026-01-25
-CL00222,P0004226,total permanent disability,G81.9,hemiplegia,625807,paid,2024-12-29,2025-02-09
-CL00223,P0002085,total permanent disability,H54.0,"blindness, both eyes",39451,paid,2025-03-19,2025-03-28
-CL00224,P0009185,critical illness,C50.9,breast cancer,93824,paid,2026-02-14,2026-03-18
-CL00225,P0007981,critical illness,C61,prostate cancer,53957,pending,2023-01-10,2023-02-23
-CL00226,P0004282,critical illness,I63.9,stroke,92985,paid,2026-06-15,2026-08-10
-CL00227,P0005390,total permanent disability,H54.0,"blindness, both eyes",108509,declined,2023-02-18,2023-04-13
-CL00228,P0007635,total permanent disability,G81.9,hemiplegia,429900,paid,2026-05-17,2026-06-22
-CL00229,P0008683,total permanent disability,G81.9,hemiplegia,286072,declined,2023-03-05,2023-04-17
-CL00230,P0002563,critical illness,C61,prostate cancer,145627,paid,2026-01-09,2026-02-19
-CL00231,P0006398,total permanent disability,H54.0,"blindness, both eyes",160233,paid,2024-02-02,2024-03-21
-CL00232,P0001603,total permanent disability,S14.1,spinal cord injury,148276,paid,2024-09-01,2024-09-27
-CL00233,P0010264,critical illness,I63.9,stroke,68762,paid,2023-02-16,2023-04-08
-CL00234,P0006596,total permanent disability,S14.1,spinal cord injury,250929,paid,2024-02-10,2024-02-18
-CL00235,P0000276,critical illness,I63.9,stroke,111111,pending,2024-02-03,2024-03-20
-CL00236,P0010803,critical illness,N18.5,kidney failure,115537,paid,2026-06-07,2026-07-23
-CL00237,P0003609,critical illness,N18.5,kidney failure,101146,paid,2024-07-09,2024-07-24
-CL00238,P0006580,critical illness,N18.5,kidney failure,211265,paid,2025-08-19,2025-09-11
-CL00239,P0006947,total permanent disability,S14.1,spinal cord injury,505973,declined,2024-04-02,2024-05-10
-CL00240,P0002492,total permanent disability,S14.1,spinal cord injury,29480,pending,2025-11-01,2025-11-17
-CL00241,P0002828,critical illness,C61,prostate cancer,489849,paid,2024-10-28,2024-12-19
-CL00242,P0000366,total permanent disability,G81.9,hemiplegia,88954,paid,2024-12-20,2025-01-16
-CL00243,P0005170,critical illness,C61,prostate cancer,464103,paid,2025-04-14,2025-05-15
-CL00244,P0002685,critical illness,C91.0,acute leukaemia,61134,pending,2023-01-28,2023-03-22
-CL00245,P0002739,critical illness,I21.9,heart attack,327643,paid,2025-06-25,2025-07-19
-CL00246,P0006252,total permanent disability,G81.9,hemiplegia,419555,paid,2026-02-14,2026-04-09
-CL00247,P0000604,total permanent disability,H54.0,"blindness, both eyes",289756,paid,2025-10-20,2025-11-27
-CL00248,P0004307,total permanent disability,H54.0,"blindness, both eyes",201569,paid,2024-11-25,2025-01-23
-CL00249,P0004949,total permanent disability,H54.0,"blindness, both eyes",8494,paid,2024-08-17,2024-10-10
-CL00250,P0009079,total permanent disability,S14.1,spinal cord injury,326814,pending,2023-04-04,2023-04-19
-CL00251,P0004204,total permanent disability,G81.9,hemiplegia,290259,pending,2024-04-18,2024-05-14
-CL00252,P0002395,critical illness,C50.9,breast cancer,70941,paid,2026-06-03,2026-07-06
-CL00253,P0004856,total permanent disability,H54.0,"blindness, both eyes",195712,paid,2024-02-10,2024-04-04
-CL00254,P0011350,total permanent disability,G81.9,hemiplegia,79916,paid,2024-04-07,2024-04-16
-CL00255,P0000702,critical illness,I21.9,heart attack,141403,paid,2024-03-21,2024-04-07
-CL00256,P0005651,total permanent disability,S14.1,spinal cord injury,93133,declined,2023-02-04,2023-03-27
-CL00257,P0001915,critical illness,C91.0,acute leukaemia,177236,paid,2023-09-28,2023-11-19
-CL00258,P0009377,total permanent disability,S14.1,spinal cord injury,274854,declined,2023-02-24,2023-04-21
-CL00259,P0008359,critical illness,C91.0,acute leukaemia,455600,paid,2024-05-21,2024-07-08
-CL00260,P0010917,critical illness,C50.9,breast cancer,190836,paid,2025-11-01,2025-12-08
-CL00261,P0005570,critical illness,I21.9,heart attack,886059,paid,2023-10-20,2023-10-25
-CL00262,P0001910,total permanent disability,G81.9,hemiplegia,163872,paid,2025-03-27,2025-05-22
-CL00263,P0003732,total permanent disability,G81.9,hemiplegia,195192,paid,2023-04-14,2023-05-15
-CL00264,P0005029,critical illness,I63.9,stroke,103933,pending,2025-12-13,2026-01-12
-CL00265,P0001361,total permanent disability,H54.0,"blindness, both eyes",439239,paid,2025-03-26,2025-05-02
-CL00266,P0010030,critical illness,C91.0,acute leukaemia,112378,declined,2024-11-24,2025-01-02
-CL00267,P0005452,critical illness,N18.5,kidney failure,159370,paid,2025-11-17,2025-12-27
-CL00268,P0002103,total permanent disability,S14.1,spinal cord injury,476595,declined,2024-04-25,2024-05-28
-CL00269,P0008409,total permanent disability,H54.0,"blindness, both eyes",140595,pending,2025-02-26,2025-04-06
-CL00270,P0002266,critical illness,C50.9,breast cancer,114945,declined,2025-08-23,2025-09-07
-CL00271,P0002150,critical illness,C91.0,acute leukaemia,44572,declined,2026-05-21,2026-07-20
-CL00272,P0001495,total permanent disability,G81.9,hemiplegia,21046,pending,2026-06-05,2026-06-12
-CL00273,P0000382,critical illness,C50.9,breast cancer,546503,paid,2023-05-25,2023-06-20
-CL00274,P0006172,total permanent disability,S14.1,spinal cord injury,83583,paid,2025-09-29,2025-11-15
-CL00275,P0005838,critical illness,N18.5,kidney failure,82458,paid,2025-08-29,2025-09-08
-CL00276,P0005789,total permanent disability,S14.1,spinal cord injury,147269,pending,2025-10-18,2025-10-28
-CL00277,P0006674,critical illness,C61,prostate cancer,321152,paid,2024-10-11,2024-11-16
-CL00278,P0003860,total permanent disability,G81.9,hemiplegia,44251,paid,2026-01-21,2026-02-26
-CL00279,P0004832,critical illness,I21.9,heart attack,389833,pending,2025-03-28,2025-05-15
-CL00280,P0010846,total permanent disability,G81.9,hemiplegia,46531,paid,2023-06-09,2023-06-14
-CL00281,P0007271,total permanent disability,G81.9,hemiplegia,180309,pending,2026-02-20,2026-02-27
-CL00282,P0008256,critical illness,C50.9,breast cancer,348735,pending,2025-11-18,2025-12-08
-CL00283,P0011224,critical illness,C91.0,acute leukaemia,1141175,declined,2024-07-07,2024-07-24
-CL00284,P0009738,critical illness,C61,prostate cancer,126659,paid,2023-05-06,2023-06-02
-CL00285,P0007827,total permanent disability,S14.1,spinal cord injury,243137,paid,2024-02-26,2024-04-09
-CL00286,P0006483,total permanent disability,H54.0,"blindness, both eyes",91148,paid,2025-01-14,2025-03-15
-CL00287,P0009933,critical illness,C91.0,acute leukaemia,442844,paid,2024-04-18,2024-04-26
-CL00288,P0003610,total permanent disability,G81.9,hemiplegia,695116,paid,2024-07-12,2024-07-20
-CL00289,P0007748,critical illness,I21.9,heart attack,428482,paid,2023-07-16,2023-09-10
-CL00290,P0010311,critical illness,I63.9,stroke,135679,paid,2025-10-28,2025-11-05
-CL00291,P0002622,critical illness,C61,prostate cancer,127490,pending,2026-05-03,2026-06-22
-CL00292,P0011320,total permanent disability,H54.0,"blindness, both eyes",185509,declined,2025-10-02,2025-12-01
-CL00293,P0007585,critical illness,C50.9,breast cancer,18307,paid,2025-06-29,2025-08-09
-CL00294,P0006688,critical illness,C50.9,breast cancer,224523,paid,2023-08-18,2023-09-26
-CL00295,P0004952,total permanent disability,G81.9,hemiplegia,206288,declined,2024-05-03,2024-06-18
-CL00296,P0003855,total permanent disability,S14.1,spinal cord injury,142723,paid,2023-04-19,2023-05-31
-CL00297,P0002462,critical illness,I63.9,stroke,324878,paid,2024-08-03,2024-09-13
-CL00298,P0000070,critical illness,I21.9,heart attack,45438,paid,2026-04-18,2026-06-17
-CL00299,P0002664,critical illness,C61,prostate cancer,331586,pending,2023-01-23,2023-02-20
-CL00300,P0002849,total permanent disability,S14.1,spinal cord injury,45578,pending,2026-01-23,2026-02-05
+CL00001,P0000048,death,C34.9,lung cancer,1000000,pending,2026-01-31,2026-03-07
+CL00002,P0000049,death,C34.9,lung cancer,10000000,paid,2026-06-08,2026-07-24
+CL00003,P0000182,death,I21.0,acute myocardial infarction,1000000,paid,2025-01-17,2025-02-17
+CL00004,P0000188,death,C22.0,liver cancer,189000,paid,2024-11-18,2024-12-01
+CL00005,P0000242,death,C22.0,liver cancer,1000000,pending,2025-08-23,2025-09-06
+CL00006,P0000483,death,C34.9,lung cancer,1000000,paid,2023-07-19,2023-07-28
+CL00007,P0000606,death,I21.0,acute myocardial infarction,2000000,paid,2024-04-05,2024-04-11
+CL00008,P0000666,death,X59,accidental injury,2000000,pending,2025-01-23,2025-03-14
+CL00009,P0000732,death,C34.9,lung cancer,1000000,paid,2025-12-25,2026-01-24
+CL00010,P0000829,death,X59,accidental injury,1000000,paid,2023-08-04,2023-09-05
+CL00011,P0000959,death,I21.0,acute myocardial infarction,1000000,pending,2024-05-05,2024-06-24
+CL00012,P0000978,death,X59,accidental injury,500000,paid,2025-04-25,2025-05-02
+CL00013,P0000998,death,I63.9,cerebral infarction,1500000,paid,2024-03-16,2024-04-07
+CL00014,P0001007,death,X59,accidental injury,3000000,paid,2024-10-17,2024-11-01
+CL00015,P0001088,death,I63.9,cerebral infarction,2000000,paid,2024-04-02,2024-05-24
+CL00016,P0001118,death,I63.9,cerebral infarction,2000000,paid,2023-11-18,2023-12-20
+CL00017,P0001136,death,I21.0,acute myocardial infarction,1000000,pending,2026-01-04,2026-01-30
+CL00018,P0001193,death,I63.9,cerebral infarction,1000000,paid,2023-01-28,2023-03-05
+CL00019,P0001210,death,I21.0,acute myocardial infarction,567000,declined,2025-05-22,2025-06-08
+CL00020,P0001213,death,X59,accidental injury,2000000,declined,2023-05-28,2023-06-24
+CL00021,P0001250,death,C22.0,liver cancer,3000000,paid,2025-05-12,2025-06-22
+CL00022,P0001271,death,I21.0,acute myocardial infarction,3000000,paid,2024-06-25,2024-07-24
+CL00023,P0001341,death,C22.0,liver cancer,500000,paid,2025-04-13,2025-05-27
+CL00024,P0001375,death,C22.0,liver cancer,1500000,paid,2024-12-31,2025-02-26
+CL00025,P0001377,death,C34.9,lung cancer,500000,paid,2024-04-01,2024-05-18
+CL00026,P0001512,death,I21.0,acute myocardial infarction,1000000,paid,2024-12-14,2025-01-17
+CL00027,P0001534,death,I63.9,cerebral infarction,3000000,paid,2024-03-07,2024-04-02
+CL00028,P0001538,death,I21.0,acute myocardial infarction,1260000,pending,2023-06-23,2023-07-19
+CL00029,P0001646,death,C34.9,lung cancer,2000000,paid,2023-07-04,2023-08-19
+CL00030,P0001647,death,I63.9,cerebral infarction,5000000,paid,2024-04-11,2024-04-24
+CL00031,P0001701,death,C34.9,lung cancer,1000000,paid,2024-03-25,2024-05-09
+CL00032,P0001754,death,I21.0,acute myocardial infarction,20000000,pending,2023-01-27,2023-02-06
+CL00033,P0001852,death,I63.9,cerebral infarction,5000000,paid,2024-10-23,2024-11-29
+CL00034,P0001930,death,I63.9,cerebral infarction,1500000,paid,2025-05-15,2025-06-21
+CL00035,P0001973,death,I63.9,cerebral infarction,2000000,paid,2024-05-16,2024-07-10
+CL00036,P0002047,death,X59,accidental injury,2000000,paid,2025-09-14,2025-11-04
+CL00037,P0002147,death,I63.9,cerebral infarction,20000000,pending,2024-03-05,2024-03-16
+CL00038,P0002159,death,C22.0,liver cancer,1500000,paid,2025-03-31,2025-04-23
+CL00039,P0002162,death,C34.9,lung cancer,1000000,paid,2025-09-28,2025-11-08
+CL00040,P0002218,death,C22.0,liver cancer,1000000,paid,2026-04-28,2026-05-27
+CL00041,P0002248,death,X59,accidental injury,8000000,paid,2023-10-09,2023-10-31
+CL00042,P0002252,death,I21.0,acute myocardial infarction,1000000,paid,2025-12-04,2025-12-16
+CL00043,P0002254,death,X59,accidental injury,1000000,paid,2026-06-09,2026-08-06
+CL00044,P0002282,death,X59,accidental injury,15000000,paid,2025-12-30,2026-01-06
+CL00045,P0002457,death,X59,accidental injury,2000000,paid,2025-07-31,2025-08-31
+CL00046,P0002467,death,I63.9,cerebral infarction,20000000,paid,2023-01-10,2023-02-27
+CL00047,P0002593,death,C22.0,liver cancer,1000000,paid,2025-01-27,2025-03-05
+CL00048,P0002624,death,I21.0,acute myocardial infarction,8000000,pending,2025-06-13,2025-07-14
+CL00049,P0002677,death,C22.0,liver cancer,2000000,pending,2023-04-18,2023-04-26
+CL00050,P0002703,death,C22.0,liver cancer,2000000,paid,2026-01-04,2026-01-29
+CL00051,P0002748,death,C22.0,liver cancer,1000000,declined,2024-05-12,2024-05-17
+CL00052,P0002776,death,X59,accidental injury,500000,pending,2023-09-19,2023-10-27
+CL00053,P0003029,death,I21.0,acute myocardial infarction,10000000,pending,2025-11-16,2025-12-24
+CL00054,P0003081,death,I63.9,cerebral infarction,378000,paid,2023-10-07,2023-11-04
+CL00055,P0003163,death,I63.9,cerebral infarction,567000,pending,2024-04-19,2024-05-20
+CL00056,P0003302,death,C22.0,liver cancer,2000000,paid,2023-08-08,2023-10-04
+CL00057,P0003378,death,I63.9,cerebral infarction,2000000,paid,2024-05-12,2024-06-03
+CL00058,P0003380,death,C34.9,lung cancer,2000000,paid,2023-09-19,2023-11-10
+CL00059,P0003498,death,I21.0,acute myocardial infarction,500000,paid,2026-04-30,2026-06-14
+CL00060,P0003500,death,C34.9,lung cancer,1500000,paid,2023-07-18,2023-08-06
+CL00061,P0003506,death,I63.9,cerebral infarction,10000000,paid,2025-03-29,2025-05-19
+CL00062,P0003547,death,C22.0,liver cancer,315000,paid,2024-03-06,2024-05-04
+CL00063,P0003808,death,I63.9,cerebral infarction,500000,paid,2023-06-21,2023-08-09
+CL00064,P0003821,death,I21.0,acute myocardial infarction,500000,pending,2024-12-02,2025-01-23
+CL00065,P0004084,death,C22.0,liver cancer,189000,paid,2024-08-31,2024-10-01
+CL00066,P0004148,death,C34.9,lung cancer,500000,paid,2023-11-05,2023-11-15
+CL00067,P0004178,death,C34.9,lung cancer,1000000,paid,2023-02-09,2023-03-09
+CL00068,P0004215,death,C34.9,lung cancer,2000000,pending,2023-03-22,2023-04-23
+CL00069,P0004279,death,X59,accidental injury,472500,pending,2023-10-29,2023-12-21
+CL00070,P0004300,death,X59,accidental injury,2000000,paid,2024-06-30,2024-07-28
+CL00071,P0004302,death,X59,accidental injury,10000000,paid,2025-05-31,2025-06-30
+CL00072,P0004341,death,C22.0,liver cancer,500000,paid,2025-03-10,2025-04-01
+CL00073,P0004391,death,X59,accidental injury,500000,paid,2024-11-21,2025-01-19
+CL00074,P0004408,death,I21.0,acute myocardial infarction,2000000,pending,2024-10-20,2024-12-11
+CL00075,P0004499,death,X59,accidental injury,2000000,paid,2024-11-08,2024-12-20
+CL00076,P0004605,death,C22.0,liver cancer,8000000,paid,2025-04-15,2025-05-18
+CL00077,P0004746,death,C34.9,lung cancer,3000000,paid,2024-02-10,2024-03-20
+CL00078,P0004776,death,I21.0,acute myocardial infarction,1000000,paid,2024-01-22,2024-02-20
+CL00079,P0004797,death,I63.9,cerebral infarction,1500000,pending,2025-04-12,2025-06-11
+CL00080,P0004829,death,C34.9,lung cancer,15000000,declined,2025-08-13,2025-08-23
+CL00081,P0004854,death,I21.0,acute myocardial infarction,10000000,paid,2023-12-26,2024-01-28
+CL00082,P0004913,death,I21.0,acute myocardial infarction,1000000,paid,2025-07-07,2025-08-27
+CL00083,P0004918,death,X59,accidental injury,500000,paid,2024-06-17,2024-08-16
+CL00084,P0005045,death,C22.0,liver cancer,10000000,declined,2024-04-08,2024-04-28
+CL00085,P0005047,death,C22.0,liver cancer,8000000,pending,2024-03-18,2024-04-18
+CL00086,P0005103,death,C22.0,liver cancer,1000000,paid,2026-04-21,2026-05-27
+CL00087,P0005140,death,C22.0,liver cancer,500000,pending,2023-10-28,2023-11-27
+CL00088,P0005211,death,C22.0,liver cancer,2000000,paid,2024-12-16,2025-02-07
+CL00089,P0005316,death,X59,accidental injury,1000000,paid,2025-03-26,2025-04-23
+CL00090,P0005392,death,I21.0,acute myocardial infarction,1000000,paid,2023-06-07,2023-06-17
+CL00091,P0005545,death,X59,accidental injury,500000,paid,2023-06-10,2023-08-01
+CL00092,P0005578,death,X59,accidental injury,20000000,paid,2026-04-09,2026-05-12
+CL00093,P0005623,death,I63.9,cerebral infarction,2000000,pending,2025-05-08,2025-07-03
+CL00094,P0005754,death,C34.9,lung cancer,3000000,paid,2023-05-20,2023-07-01
+CL00095,P0005780,death,C34.9,lung cancer,2000000,paid,2023-01-11,2023-02-22
+CL00096,P0005928,death,I21.0,acute myocardial infarction,1000000,paid,2025-01-30,2025-03-29
+CL00097,P0005951,death,X59,accidental injury,1000000,declined,2025-09-13,2025-10-09
+CL00098,P0006027,death,I63.9,cerebral infarction,8000000,paid,2025-03-20,2025-05-09
+CL00099,P0006137,death,I63.9,cerebral infarction,3000000,paid,2025-11-01,2025-11-18
+CL00100,P0006159,death,I21.0,acute myocardial infarction,3000000,paid,2023-10-15,2023-10-29
+CL00101,P0006167,death,C34.9,lung cancer,189000,declined,2026-01-09,2026-01-14
+CL00102,P0006244,death,I21.0,acute myocardial infarction,10000000,paid,2023-03-25,2023-04-10
+CL00103,P0006309,death,C22.0,liver cancer,500000,paid,2024-11-08,2024-12-03
+CL00104,P0006321,death,C34.9,lung cancer,252000,paid,2024-01-13,2024-01-26
+CL00105,P0006371,death,I63.9,cerebral infarction,1500000,pending,2023-05-24,2023-07-05
+CL00106,P0006385,death,C34.9,lung cancer,2000000,paid,2025-01-17,2025-02-25
+CL00107,P0006468,death,I21.0,acute myocardial infarction,10000000,pending,2023-03-02,2023-03-16
+CL00108,P0006502,death,X59,accidental injury,1000000,paid,2025-04-01,2025-04-09
+CL00109,P0006541,death,I63.9,cerebral infarction,3000000,pending,2024-11-24,2024-12-10
+CL00110,P0006684,death,I63.9,cerebral infarction,500000,paid,2024-10-02,2024-10-27
+CL00111,P0006783,death,I63.9,cerebral infarction,20000000,paid,2025-11-06,2025-11-22
+CL00112,P0006856,death,C34.9,lung cancer,3000000,paid,2024-06-16,2024-06-24
+CL00113,P0006860,death,I21.0,acute myocardial infarction,5000000,paid,2023-02-23,2023-04-05
+CL00114,P0006929,death,I63.9,cerebral infarction,8000000,declined,2025-01-30,2025-02-04
+CL00115,P0006987,death,X59,accidental injury,500000,paid,2025-09-19,2025-10-07
+CL00116,P0006994,death,I21.0,acute myocardial infarction,500000,paid,2025-01-21,2025-02-21
+CL00117,P0007003,death,I21.0,acute myocardial infarction,1000000,paid,2023-03-25,2023-04-25
+CL00118,P0007117,death,C34.9,lung cancer,15000000,paid,2025-01-17,2025-03-12
+CL00119,P0007156,death,C22.0,liver cancer,20000000,paid,2024-06-17,2024-06-23
+CL00120,P0007162,death,I63.9,cerebral infarction,2000000,paid,2025-05-18,2025-06-05
+CL00121,P0007173,death,I21.0,acute myocardial infarction,1000000,paid,2023-07-25,2023-09-12
+CL00122,P0007214,death,I21.0,acute myocardial infarction,1000000,declined,2026-02-06,2026-03-05
+CL00123,P0007261,death,C34.9,lung cancer,1500000,paid,2025-01-01,2025-02-21
+CL00124,P0007291,death,I21.0,acute myocardial infarction,500000,paid,2023-06-17,2023-07-04
+CL00125,P0007330,death,X59,accidental injury,500000,paid,2023-06-24,2023-07-07
+CL00126,P0007331,death,C22.0,liver cancer,1500000,paid,2023-11-20,2023-12-18
+CL00127,P0007395,death,C22.0,liver cancer,1000000,paid,2023-12-27,2024-01-17
+CL00128,P0007596,death,I21.0,acute myocardial infarction,2000000,paid,2024-02-27,2024-04-07
+CL00129,P0007650,death,X59,accidental injury,1000000,declined,2025-03-25,2025-04-08
+CL00130,P0007759,death,I63.9,cerebral infarction,2000000,paid,2025-06-15,2025-06-20
+CL00131,P0007766,death,C22.0,liver cancer,500000,paid,2023-06-15,2023-07-11
+CL00132,P0007799,death,X59,accidental injury,1000000,paid,2025-01-01,2025-01-31
+CL00133,P0007818,death,I63.9,cerebral infarction,500000,paid,2025-11-18,2025-12-12
+CL00134,P0007884,death,C22.0,liver cancer,8000000,paid,2025-04-09,2025-05-12
+CL00135,P0007930,death,I21.0,acute myocardial infarction,500000,paid,2024-06-13,2024-07-15
+CL00136,P0007991,death,C22.0,liver cancer,20000000,declined,2023-07-05,2023-09-02
+CL00137,P0008169,death,C34.9,lung cancer,1000000,paid,2026-01-25,2026-03-24
+CL00138,P0008293,death,I21.0,acute myocardial infarction,3000000,pending,2025-03-08,2025-04-29
+CL00139,P0008339,death,X59,accidental injury,8000000,declined,2026-04-19,2026-06-01
+CL00140,P0008362,death,X59,accidental injury,2000000,pending,2024-01-01,2024-01-10
+CL00141,P0008395,death,I63.9,cerebral infarction,3000000,paid,2024-11-21,2025-01-05
+CL00142,P0008467,death,C34.9,lung cancer,2000000,paid,2023-05-28,2023-07-25
+CL00143,P0008480,death,C22.0,liver cancer,283500,paid,2026-06-15,2026-07-04
+CL00144,P0008482,death,X59,accidental injury,500000,paid,2025-03-14,2025-05-02
+CL00145,P0008494,death,I21.0,acute myocardial infarction,1000000,pending,2025-07-21,2025-09-04
+CL00146,P0008518,death,C22.0,liver cancer,2016000,paid,2025-10-17,2025-11-29
+CL00147,P0008535,death,X59,accidental injury,2000000,pending,2025-01-03,2025-02-13
+CL00148,P0008593,death,C34.9,lung cancer,500000,paid,2026-04-19,2026-04-24
+CL00149,P0008668,death,C34.9,lung cancer,20000000,paid,2024-07-04,2024-07-31
+CL00150,P0008804,death,C22.0,liver cancer,5000000,paid,2024-11-18,2024-12-08
+CL00151,P0008863,death,C34.9,lung cancer,500000,paid,2025-06-12,2025-07-17
+CL00152,P0008864,death,I21.0,acute myocardial infarction,8000000,paid,2026-05-14,2026-06-11
+CL00153,P0008915,death,I63.9,cerebral infarction,1000000,pending,2026-04-22,2026-05-21
+CL00154,P0008930,death,X59,accidental injury,3000000,declined,2025-12-12,2026-02-03
+CL00155,P0009043,death,C22.0,liver cancer,500000,paid,2023-08-11,2023-09-12
+CL00156,P0009069,death,C22.0,liver cancer,1000000,paid,2025-06-13,2025-07-09
+CL00157,P0009094,death,I63.9,cerebral infarction,1000000,paid,2024-09-05,2024-11-01
+CL00158,P0009148,death,I63.9,cerebral infarction,8000000,paid,2026-01-28,2026-03-18
+CL00159,P0009189,death,C34.9,lung cancer,2000000,pending,2025-10-19,2025-11-01
+CL00160,P0009196,death,C22.0,liver cancer,5000000,paid,2023-11-03,2023-12-29
+CL00161,P0009204,death,X59,accidental injury,1000000,paid,2024-11-17,2025-01-06
+CL00162,P0009221,death,I63.9,cerebral infarction,10000000,paid,2024-04-01,2024-05-03
+CL00163,P0009237,death,X59,accidental injury,8000000,paid,2025-11-10,2025-12-23
+CL00164,P0009289,death,C22.0,liver cancer,30000000,paid,2024-05-26,2024-06-10
+CL00165,P0009312,death,C34.9,lung cancer,2016000,paid,2026-05-07,2026-06-11
+CL00166,P0009321,death,C34.9,lung cancer,2000000,paid,2026-06-18,2026-07-02
+CL00167,P0009348,death,C34.9,lung cancer,1000000,paid,2024-06-18,2024-06-28
+CL00168,P0009395,death,I63.9,cerebral infarction,500000,paid,2025-09-26,2025-10-02
+CL00169,P0009408,death,C34.9,lung cancer,1512000,paid,2026-02-22,2026-04-19
+CL00170,P0009446,death,I63.9,cerebral infarction,2000000,paid,2025-04-27,2025-05-05
+CL00171,P0009533,death,I21.0,acute myocardial infarction,8000000,paid,2025-05-16,2025-07-02
+CL00172,P0009671,death,I21.0,acute myocardial infarction,10000000,declined,2024-09-21,2024-11-13
+CL00173,P0009759,death,X59,accidental injury,630000,paid,2025-12-28,2026-01-02
+CL00174,P0009798,death,I21.0,acute myocardial infarction,8000000,declined,2023-04-14,2023-05-09
+CL00175,P0009961,death,X59,accidental injury,3000000,pending,2023-04-13,2023-04-21
+CL00176,P0010059,death,C34.9,lung cancer,2000000,declined,2024-06-11,2024-07-14
+CL00177,P0010075,death,C34.9,lung cancer,500000,paid,2025-03-03,2025-04-07
+CL00178,P0010109,death,X59,accidental injury,15000000,declined,2026-05-20,2026-06-24
+CL00179,P0010157,death,C22.0,liver cancer,5000000,paid,2025-04-30,2025-06-27
+CL00180,P0010206,death,I63.9,cerebral infarction,1000000,paid,2023-04-12,2023-05-15
+CL00181,P0010262,death,C22.0,liver cancer,500000,paid,2025-12-30,2026-02-01
+CL00182,P0010305,death,C34.9,lung cancer,1000000,paid,2023-10-10,2023-12-06
+CL00183,P0010310,death,C34.9,lung cancer,1500000,paid,2023-07-05,2023-08-16
+CL00184,P0010341,death,C22.0,liver cancer,1000000,paid,2025-04-17,2025-05-11
+CL00185,P0010367,death,C34.9,lung cancer,3000000,paid,2024-03-03,2024-04-09
+CL00186,P0010377,death,X59,accidental injury,500000,paid,2024-08-26,2024-09-06
+CL00187,P0010403,death,I21.0,acute myocardial infarction,1000000,paid,2023-01-25,2023-03-16
+CL00188,P0010411,death,I21.0,acute myocardial infarction,1000000,pending,2025-07-17,2025-09-13
+CL00189,P0010434,death,C34.9,lung cancer,2000000,paid,2026-01-20,2026-02-19
+CL00190,P0010453,death,I21.0,acute myocardial infarction,315000,pending,2025-11-03,2025-11-21
+CL00191,P0010485,death,I63.9,cerebral infarction,1000000,paid,2024-09-29,2024-11-27
+CL00192,P0010507,death,I63.9,cerebral infarction,30000000,paid,2025-12-03,2026-01-25
+CL00193,P0010549,death,I21.0,acute myocardial infarction,1000000,paid,2025-04-05,2025-05-22
+CL00194,P0010597,death,C22.0,liver cancer,10000000,pending,2025-09-11,2025-09-16
+CL00195,P0010600,death,C22.0,liver cancer,8000000,paid,2023-05-04,2023-06-01
+CL00196,P0010681,death,I21.0,acute myocardial infarction,500000,paid,2024-08-17,2024-09-24
+CL00197,P0010740,death,C22.0,liver cancer,5000000,paid,2023-05-30,2023-07-29
+CL00198,P0010749,death,C22.0,liver cancer,1500000,paid,2025-10-14,2025-11-22
+CL00199,P0010867,death,I63.9,cerebral infarction,5000000,pending,2024-12-22,2024-12-27
+CL00200,P0010877,death,I21.0,acute myocardial infarction,10000000,paid,2026-03-15,2026-04-24
+CL00201,P0010913,death,I63.9,cerebral infarction,10000000,paid,2026-03-11,2026-04-06
+CL00202,P0010953,death,I63.9,cerebral infarction,1000000,pending,2024-07-09,2024-07-17
+CL00203,P0010981,death,X59,accidental injury,1000000,paid,2023-05-06,2023-07-01
+CL00204,P0010987,death,C22.0,liver cancer,2000000,pending,2025-07-03,2025-08-02
+CL00205,P0011032,death,C34.9,lung cancer,20000000,paid,2024-01-01,2024-01-08
+CL00206,P0011096,death,X59,accidental injury,3000000,paid,2024-08-08,2024-08-27
+CL00207,P0011144,death,C22.0,liver cancer,500000,paid,2023-02-22,2023-04-01
+CL00208,P0011466,death,C22.0,liver cancer,10000000,paid,2024-03-17,2024-04-17
+CL00209,P0011467,total permanent disability,G81.9,hemiplegia,13797457,pending,2024-12-27,2025-01-21
+CL00210,P0003271,critical illness,C61,prostate cancer,230238,pending,2023-07-26,2023-08-08
+CL00211,P0003606,critical illness,I63.9,stroke,976425,paid,2024-08-28,2024-09-19
+CL00212,P0004611,critical illness,C61,prostate cancer,2898106,pending,2025-01-27,2025-02-01
+CL00213,P0011105,critical illness,I63.9,stroke,827580,pending,2023-11-27,2023-12-20
+CL00214,P0000186,total permanent disability,H54.0,"blindness, both eyes",1762522,paid,2024-11-07,2024-12-03
+CL00215,P0008764,total permanent disability,G81.9,hemiplegia,519246,pending,2025-12-23,2026-01-05
+CL00216,P0003926,critical illness,I63.9,stroke,1537230,pending,2026-02-21,2026-03-06
+CL00217,P0002456,critical illness,C91.0,acute leukaemia,2334480,paid,2024-12-16,2025-02-07
+CL00218,P0000960,total permanent disability,H54.0,"blindness, both eyes",614166,paid,2025-05-13,2025-06-09
+CL00219,P0008389,total permanent disability,S14.1,spinal cord injury,1496400,paid,2025-05-16,2025-05-29
+CL00220,P0000224,total permanent disability,H54.0,"blindness, both eyes",4465190,paid,2026-05-24,2026-06-26
+CL00221,P0002337,critical illness,N18.5,kidney failure,1494933,paid,2025-11-29,2026-01-25
+CL00222,P0004226,total permanent disability,G81.9,hemiplegia,8940100,paid,2024-12-29,2025-02-09
+CL00223,P0002085,total permanent disability,H54.0,"blindness, both eyes",986275,paid,2025-03-19,2025-03-28
+CL00224,P0009185,critical illness,C50.9,breast cancer,426472,paid,2026-02-14,2026-03-18
+CL00225,P0007981,critical illness,C61,prostate cancer,899283,pending,2023-01-10,2023-02-23
+CL00226,P0004282,critical illness,I63.9,stroke,4649250,paid,2026-06-15,2026-08-10
+CL00227,P0005390,total permanent disability,H54.0,"blindness, both eyes",678181,declined,2023-02-18,2023-04-13
+CL00228,P0007635,total permanent disability,G81.9,hemiplegia,661384,paid,2026-05-17,2026-06-22
+CL00229,P0008683,total permanent disability,G81.9,hemiplegia,953573,declined,2023-03-05,2023-04-17
+CL00230,P0002563,critical illness,C61,prostate cancer,560103,paid,2026-01-09,2026-02-19
+CL00231,P0006398,total permanent disability,H54.0,"blindness, both eyes",970642,paid,2024-02-02,2024-03-21
+CL00232,P0001603,total permanent disability,S14.1,spinal cord injury,370690,paid,2024-09-01,2024-09-27
+CL00233,P0010264,critical illness,I63.9,stroke,10314300,paid,2023-02-16,2023-04-08
+CL00234,P0006596,total permanent disability,S14.1,spinal cord injury,836430,paid,2024-02-10,2024-02-18
+CL00235,P0000276,critical illness,I63.9,stroke,854700,pending,2024-02-03,2024-03-20
+CL00236,P0010803,critical illness,N18.5,kidney failure,404379,paid,2026-06-07,2026-07-23
+CL00237,P0003609,critical illness,N18.5,kidney failure,2758527,paid,2024-07-09,2024-07-24
+CL00238,P0006580,critical illness,N18.5,kidney failure,150903,paid,2025-08-19,2025-09-11
+CL00239,P0006947,total permanent disability,S14.1,spinal cord injury,3614092,declined,2024-04-02,2024-05-10
+CL00240,P0002492,total permanent disability,S14.1,spinal cord injury,46431,pending,2025-11-01,2025-11-17
+CL00241,P0002828,critical illness,C61,prostate cancer,753613,paid,2024-10-28,2024-12-19
+CL00242,P0000366,total permanent disability,G81.9,hemiplegia,222385,paid,2024-12-20,2025-01-16
+CL00243,P0005170,critical illness,C61,prostate cancer,2730017,paid,2025-04-14,2025-05-15
+CL00244,P0002685,critical illness,C91.0,acute leukaemia,382087,pending,2023-01-28,2023-03-22
+CL00245,P0002739,critical illness,I21.9,heart attack,6552860,paid,2025-06-25,2025-07-19
+CL00246,P0006252,total permanent disability,G81.9,hemiplegia,5827152,paid,2026-02-14,2026-04-09
+CL00247,P0000604,total permanent disability,H54.0,"blindness, both eyes",965853,paid,2025-10-20,2025-11-27
+CL00248,P0004307,total permanent disability,H54.0,"blindness, both eyes",1343793,paid,2024-11-25,2025-01-23
+CL00249,P0004949,total permanent disability,H54.0,"blindness, both eyes",3397600,paid,2024-08-17,2024-10-10
+CL00250,P0009079,total permanent disability,S14.1,spinal cord injury,9078166,pending,2023-04-04,2023-04-19
+CL00251,P0004204,total permanent disability,G81.9,hemiplegia,1583230,pending,2024-04-18,2024-05-14
+CL00252,P0002395,critical illness,C50.9,breast cancer,1091400,paid,2026-06-03,2026-07-06
+CL00253,P0004856,total permanent disability,H54.0,"blindness, both eyes",1957120,paid,2024-02-10,2024-04-04
+CL00254,P0011350,total permanent disability,G81.9,hemiplegia,332983,paid,2024-04-07,2024-04-16
+CL00255,P0000702,critical illness,I21.9,heart attack,1767537,paid,2024-03-21,2024-04-07
+CL00256,P0005651,total permanent disability,S14.1,spinal cord injury,931330,declined,2023-02-04,2023-03-27
+CL00257,P0001915,critical illness,C91.0,acute leukaemia,4923222,paid,2023-09-28,2023-11-19
+CL00258,P0009377,total permanent disability,S14.1,spinal cord injury,824562,declined,2023-02-24,2023-04-21
+CL00259,P0008359,critical illness,C91.0,acute leukaemia,5607384,paid,2024-05-21,2024-07-08
+CL00260,P0010917,critical illness,C50.9,breast cancer,4770900,paid,2025-11-01,2025-12-08
+CL00261,P0005570,critical illness,I21.9,heart attack,7876080,paid,2023-10-20,2023-10-25
+CL00262,P0001910,total permanent disability,G81.9,hemiplegia,1404617,paid,2025-03-27,2025-05-22
+CL00263,P0003732,total permanent disability,G81.9,hemiplegia,1171152,paid,2023-04-14,2023-05-15
+CL00264,P0005029,critical illness,I63.9,stroke,831464,pending,2025-12-13,2026-01-12
+CL00265,P0001361,total permanent disability,H54.0,"blindness, both eyes",354225,paid,2025-03-26,2025-05-02
+CL00266,P0010030,critical illness,C91.0,acute leukaemia,1872966,declined,2024-11-24,2025-01-02
+CL00267,P0005452,critical illness,N18.5,kidney failure,796850,paid,2025-11-17,2025-12-27
+CL00268,P0002103,total permanent disability,S14.1,spinal cord injury,12998045,declined,2024-04-25,2024-05-28
+CL00269,P0008409,total permanent disability,H54.0,"blindness, both eyes",369061,pending,2025-02-26,2025-04-06
+CL00270,P0002266,critical illness,C50.9,breast cancer,334224,declined,2025-08-23,2025-09-07
+CL00271,P0002150,critical illness,C91.0,acute leukaemia,810400,declined,2026-05-21,2026-07-20
+CL00272,P0001495,total permanent disability,G81.9,hemiplegia,7015333,pending,2026-06-05,2026-06-12
+CL00273,P0000382,critical illness,C50.9,breast cancer,6726190,paid,2023-05-25,2023-06-20
+CL00274,P0006172,total permanent disability,S14.1,spinal cord injury,278610,paid,2025-09-29,2025-11-15
+CL00275,P0005838,critical illness,N18.5,kidney failure,824580,paid,2025-08-29,2025-09-08
+CL00276,P0005789,total permanent disability,S14.1,spinal cord injury,4908966,pending,2025-10-18,2025-10-28
+CL00277,P0006674,critical illness,C61,prostate cancer,642304,paid,2024-10-11,2024-11-16
+CL00278,P0003860,total permanent disability,G81.9,hemiplegia,3687583,paid,2026-01-21,2026-02-26
+CL00279,P0004832,critical illness,I21.9,heart attack,1624304,pending,2025-03-28,2025-05-15
+CL00280,P0010846,total permanent disability,G81.9,hemiplegia,263830,paid,2023-06-09,2023-06-14
+CL00281,P0007271,total permanent disability,G81.9,hemiplegia,721236,pending,2026-02-20,2026-02-27
+CL00282,P0008256,critical illness,C50.9,breast cancer,1494578,pending,2025-11-18,2025-12-08
+CL00283,P0011224,critical illness,C91.0,acute leukaemia,28529375,declined,2024-07-07,2024-07-24
+CL00284,P0009738,critical illness,C61,prostate cancer,703661,paid,2023-05-06,2023-06-02
+CL00285,P0007827,total permanent disability,S14.1,spinal cord injury,6946771,paid,2024-02-26,2024-04-09
+CL00286,P0006483,total permanent disability,H54.0,"blindness, both eyes",1215306,paid,2025-01-14,2025-03-15
+CL00287,P0009933,critical illness,C91.0,acute leukaemia,202903,paid,2024-04-18,2024-04-26
+CL00288,P0003610,total permanent disability,G81.9,hemiplegia,4965114,paid,2024-07-12,2024-07-20
+CL00289,P0007748,critical illness,I21.9,heart attack,659203,paid,2023-07-16,2023-09-10
+CL00290,P0010311,critical illness,I63.9,stroke,211998,paid,2025-10-28,2025-11-05
+CL00291,P0002622,critical illness,C61,prostate cancer,1274900,pending,2026-05-03,2026-06-22
+CL00292,P0011320,total permanent disability,H54.0,"blindness, both eyes",5707969,declined,2025-10-02,2025-12-01
+CL00293,P0007585,critical illness,C50.9,breast cancer,259501,paid,2025-06-29,2025-08-09
+CL00294,P0006688,critical illness,C50.9,breast cancer,1464280,paid,2023-08-18,2023-09-26
+CL00295,P0004952,total permanent disability,G81.9,hemiplegia,491161,declined,2024-05-03,2024-06-18
+CL00296,P0003855,total permanent disability,S14.1,spinal cord injury,5097250,paid,2023-04-19,2023-05-31
+CL00297,P0002462,critical illness,I63.9,stroke,9024388,paid,2024-08-03,2024-09-13
+CL00298,P0000070,critical illness,I21.9,heart attack,227190,paid,2026-04-18,2026-06-17
+CL00299,P0002664,critical illness,C61,prostate cancer,884229,pending,2023-01-23,2023-02-20
+CL00300,P0002849,total permanent disability,S14.1,spinal cord injury,1367340,pending,2026-01-23,2026-02-05

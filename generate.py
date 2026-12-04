@@ -296,8 +296,10 @@ def build_agents(sales: pd.DataFrame) -> pd.DataFrame:
 
 # ---------------------------------------------------------------- policies
 
+# Keys are the Kaggle source's US-style labels and drive r.choice(), so their order must
+# not change. Codes and HK-market descriptions are applied in apply_hk_market() below.
 PRODUCT_CODE = {"Term Life": "TL-BASIC", "Whole Life": "WL-CLASSIC",
-                "Universal Life": "UL-FLEX", "Variable Life": "VL-GROWTH"}
+                "Universal Life": "UL-FLEX", "Variable Life": "ILAS-GROWTH"}
 UW_CLASS = {"Excellent": "preferred", "Good": "standard", "Fair": "standard", "Poor": "substandard"}
 
 
@@ -480,13 +482,231 @@ def build_ci_policies(customers: pd.DataFrame, agents: pd.DataFrame) -> pd.DataF
     return pd.DataFrame(rows)
 
 
+# ------------------------------------------------- HK market terms + pricing
+# Runs after policies, beneficiaries and claims are built, on its own RNG streams, so no
+# seeded record moves: only product labels, sums insured, premiums and claim amounts
+# change. Reference tables and their sources: data/raw/hk_market/SOURCES.md.
+
+HK_MARKET = RAW / "hk_market"
+
+HK_PRODUCTS = {
+    "TL-BASIC": ("Term life", "nx1 Term Life Plan (10-year renewable)"),
+    "WL-CLASSIC": ("Participating whole life", "nx1 Legacy Whole Life Plan (participating)"),
+    "UL-FLEX": ("Universal life (UL)", "nx1 Prestige Universal Life Plan"),
+    "ILAS-GROWTH": ("Investment-linked assurance scheme (ILAS)",
+                    "nx1 Growth Investment-Linked Plan"),
+    "QDAP-LIFE": ("Qualifying deferred annuity policy (QDAP)",
+                  "nx1 Lifetime Deferred Annuity Plan"),
+}
+
+
+def _sex_smoker(cust) -> tuple[str, bool]:
+    sex = {"Male": "male", "Female": "female"}.get(cust["gender"])
+    return sex, cust["smoking_status"] == "Current smoker"
+
+
+def _rate(table: pd.DataFrame, age: int, sex: str | None, smoker: bool) -> float:
+    age = int(min(max(age, table.index.min()), table.index.max()))
+    row = table.loc[age]
+    s = "smoker" if smoker else "non_smoker"
+    if sex is None:  # unrecorded sex: average the two
+        return (row[f"male_{s}"] + row[f"female_{s}"]) / 2
+    return float(row[f"{sex}_{s}"])
+
+
+def _annuity_factor(n: int, i: float = 0.03) -> float:
+    return n if n <= 1 else (1 - (1 + i) ** -n) / i * (1 + i)
+
+
+def apply_hk_market(policies: pd.DataFrame, customers: pd.DataFrame,
+                    claims: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    term = pd.read_csv(HK_MARKET / "term_life_monthly_rates_per_1m.csv").set_index("issue_age")
+    cust = customers.set_index("customer_id")
+    claimed = set(claims["policy_id"])
+    out = []
+    for i, (_, pol) in enumerate(policies.iterrows()):
+        r = random.Random(SEED * 97 + i)
+        c = cust.loc[pol["customer_id"]]
+        start = date.fromisoformat(pol["policy_start_date"])
+        issue_age = max(18, int(c["age"]) - (REF_DATE - start).days // 365)
+        sex, smoker = _sex_smoker(c)
+        code = pol["product_code"]
+        # QDAP: HK taxpayers only, issue age 30-60, in force, never claimed on
+        if (c["residency"] == "HK" and 30 <= issue_age <= 60 and pol["status"] == "inforce"
+                and pol["policy_id"] not in claimed and code in ("TL-BASIC", "WL-CLASSIC")
+                and r.random() < 0.10):
+            code = "QDAP-LIFE"
+        load = 1.3 if smoker else 1.0
+        annuity_start, annuity_period = None, None
+        if code == "TL-BASIC":
+            # Bowtie 10-year level term, monthly HK$ per HK$1m (indicative market rate)
+            si = r.choices([500_000, 1_000_000, 1_500_000, 2_000_000, 3_000_000, 5_000_000],
+                           weights=(15, 35, 15, 20, 10, 5))[0]
+            annual = _rate(term, issue_age, sex, smoker) * 12 * si / 1_000_000
+            ppt, mode = 10, "monthly"
+        elif code == "WL-CLASSIC":
+            # ASSUMPTION: single-premium equivalent 18% of SI at 20, +0.8 pt a year of age
+            si = r.choices([500_000, 1_000_000, 2_000_000, 3_000_000], weights=(30, 40, 20, 10))[0]
+            ppt = r.choice([5, 10, 20, 25])
+            spe = si * (0.18 + 0.008 * (issue_age - 20)) * load * (0.92 if sex == "female" else 1.0)
+            annual = spe / _annuity_factor(ppt)
+            mode = "annual"
+        elif code == "UL-FLEX":
+            # ASSUMPTION anchored on HK premium-financing examples (USD1m single premiums)
+            si = r.choices([5_000_000, 8_000_000, 10_000_000, 15_000_000, 20_000_000, 30_000_000],
+                           weights=(25, 25, 20, 15, 10, 5))[0]
+            ppt = r.choices([1, 5], weights=(70, 30))[0]
+            total = si * (0.12 + 0.006 * max(0, issue_age - 30)) * load
+            annual = total / ppt
+            mode = "single" if ppt == 1 else "annual"
+        elif code == "ILAS-GROWTH":
+            # ASSUMPTION: regular-premium ILAS; minimum death benefit 105% of premiums paid
+            monthly = r.choice([1_000, 1_500, 2_000, 3_000, 5_000, 8_000])
+            ppt = r.choice([10, 15, 20, 25])
+            annual = monthly * 12
+            si = annual * ppt * 1.05
+            mode = "monthly"
+        else:  # QDAP-LIFE, modelled on Sun Life Foresight (to age 100) and FWD RetireFun
+            ppt = r.choice([5, 10])
+            annual = r.choice([36_000, 48_000, 60_000, 90_000, 120_000])
+            annuity_start = r.choice([a for a in (55, 60, 65, 70) if a >= issue_age + ppt]
+                                     or [issue_age + ppt])
+            annuity_period = r.choices(["to age 100", "20 years", "10 years"],
+                                       weights=(60, 25, 15))[0]
+            si = None  # an annuity has no sum insured; death benefit = premiums paid
+            mode = "annual"
+        row = pol.to_dict()
+        row.update({
+            "product_code": code,
+            "policy_type": HK_PRODUCTS[code][0],
+            "product_name": HK_PRODUCTS[code][1],
+            "coverage_amount": si,
+            "annual_premium": round(annual, 2),
+            "monthly_premium": None if mode == "single" else round(annual / 12, 2),
+            "premium_mode": mode,
+            "premium_payment_term_years": ppt,
+            "annuity_start_age": annuity_start,
+            "annuity_period": annuity_period,
+        })
+        out.append(row)
+    new = pd.DataFrame(out).rename(columns={"coverage_amount": "sum_insured"})
+    cols = ["policy_id", "customer_id", "agent_id", "product_code", "policy_type", "product_name",
+            "sum_insured", "currency", "annual_premium", "monthly_premium", "premium_mode",
+            "premium_payment_term_years", "annuity_start_age", "annuity_period",
+            "policy_start_date", "status", "sales_channel", "underwriting_class"]
+    new = new[cols]
+
+    # claim amounts keep their share of cover, rescaled to the new sum insured
+    old_cov = dict(zip(policies["policy_id"], policies["coverage_amount"]))
+    new_si = dict(zip(new["policy_id"], new["sum_insured"]))
+    claims = claims.copy()
+    claims["claim_amount"] = [
+        int(new_si[p] * amt / old_cov[p]) for p, amt in zip(claims["policy_id"], claims["claim_amount"])
+    ]
+    return new, claims
+
+
+# ---------------------------------------------------------------- VHIS (medical)
+# Voluntary Health Insurance Scheme: HK's government-certified individual hospital
+# insurance. Sold by life insurers, HK residents (HKID holders) only here.
+
+VHIS_PROCEDURES = [
+    # (ICD-10, diagnosis, procedure, ASSUMED private-hospital bill range HK$)
+    ("K63.5", "colonic polyp", "colonoscopy with polypectomy", 15_000, 35_000),
+    ("H25.9", "senile cataract", "phacoemulsification with lens implant", 30_000, 55_000),
+    ("J18.9", "pneumonia", "medical admission", 25_000, 60_000),
+    ("K40.9", "inguinal hernia", "laparoscopic hernia repair", 50_000, 90_000),
+    ("N20.0", "kidney stone", "ureteroscopy with laser lithotripsy", 50_000, 100_000),
+    ("K35.8", "acute appendicitis", "laparoscopic appendicectomy", 70_000, 110_000),
+    ("J34.2", "deviated nasal septum", "septoplasty", 45_000, 80_000),
+    ("M23.2", "meniscus tear", "knee arthroscopy", 80_000, 140_000),
+    ("K80.2", "gallstones", "laparoscopic cholecystectomy", 90_000, 150_000),
+    ("D25.9", "uterine fibroid", "laparoscopic myomectomy", 80_000, 160_000),
+]
+
+
+def build_vhis(customers: pd.DataFrame, agents: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    med = pd.read_csv(HK_MARKET / "vhis_premium_medians.csv")
+    tables = {p: g.set_index("age") for p, g in med.groupby("vhis_plan")}
+    hk_agents = agents[(agents["branch"].str[:2] == "HK")
+                       & (agents["employment_status"] == "active")]["agent_id"].tolist()
+    pols, claims = [], []
+    for i, (_, c) in enumerate(customers.iterrows()):
+        if c["national_id_type"] != "HKID":
+            continue
+        r = random.Random(SEED * 101 + i)
+        if r.random() >= 0.35:
+            continue
+        sex, smoker = _sex_smoker(c)
+        plan = r.choices(["standard", "flexi"], weights=(35, 65))[0]
+        if plan == "standard":
+            ward, limit, deductible, mult = "general ward", 420_000, 0, 1.0
+        else:
+            ward, limit, mult = r.choices(
+                [("general ward", 1_000_000, 0.8), ("semi-private room", 2_000_000, 1.0),
+                 ("private room", 5_000_000, 1.6)], weights=(25, 55, 20))[0]
+            deductible = r.choices([0, 10_000, 20_000], weights=(60, 25, 15))[0]
+            mult *= {0: 1.0, 10_000: 0.8, 20_000: 0.7}[deductible]
+        premium = round(_rate(tables[plan], int(c["age"]), sex, smoker) * mult)
+        start = rand_date(r, date(2019, 4, 1), date(2026, 6, 30))  # VHIS launched 1 Apr 2019
+        vid = f"VH{len(pols) + 1:05d}"
+        pols.append({
+            "vhis_policy_id": vid,
+            "customer_id": c["customer_id"],
+            "agent_id": r.choice(hk_agents),
+            "product_code": "VHIS-STD" if plan == "standard" else "VHIS-FLEXI",
+            "product_name": ("nx1 VHIS Standard Plan" if plan == "standard"
+                             else "nx1 VHIS Flexi Plan"),
+            "vhis_plan_type": f"{plan.title()} Plan",
+            "ward_class": ward,
+            "annual_benefit_limit": limit,
+            "deductible": deductible,
+            "currency": "HKD",
+            "annual_premium": premium,
+            "tax_deductible_premium": min(premium, 8_000),
+            "sales_channel": r.choices(["agency", "bancassurance", "online"], weights=(55, 25, 20))[0],
+            "policy_start_date": start.isoformat(),
+            "status": r.choices(["inforce", "lapsed"], weights=(92, 8))[0],
+        })
+        # hospital claims: ~12% of policies have one, a few have two
+        n_claims = 0 if r.random() > 0.12 else (2 if r.random() < 0.15 else 1)
+        if start > REF_DATE - timedelta(days=120):
+            n_claims = 0  # too new to have claimed (90-day waiting period)
+        for _ in range(n_claims):
+            code, diag, proc, lo, hi = r.choice(VHIS_PROCEDURES)
+            billed = r.uniform(lo, hi)
+            if r.random() < 0.05:  # outlier bill, the review-flag case
+                billed *= r.uniform(1.6, 2.5)
+            billed = int(round(billed, -2))
+            adm = rand_date(r, start + timedelta(days=90), REF_DATE - timedelta(days=14))
+            nights = r.choice([0, 1, 1, 2, 2, 3, 4, 6]) if code != "J18.9" else r.randint(3, 8)
+            eligible = int(billed * (r.uniform(0.6, 0.85) if plan == "standard" else r.uniform(0.85, 1.0)))
+            claims.append({
+                "vhis_claim_id": f"VC{len(claims) + 1:05d}",
+                "vhis_policy_id": vid,
+                "diagnosis_code": code,
+                "diagnosis_description": diag,
+                "procedure": proc,
+                "admission_date": adm.isoformat(),
+                "discharge_date": (adm + timedelta(days=nights)).isoformat(),
+                "nights": nights,
+                "room_class": ward,
+                "billed_amount": billed,
+                "eligible_amount": eligible,
+                "paid_amount": max(0, min(eligible - deductible, limit)),
+                "status": r.choices(["paid", "pending", "declined"], weights=(85, 10, 5))[0],
+            })
+    return pd.DataFrame(pols), pd.DataFrame(claims)
+
+
 # ---------------------------------------------------------------- data dictionary
 
 def build_data_dictionary(tables: dict[str, pd.DataFrame]) -> pd.DataFrame:
     SENSITIVE = {"health_status", "smoking_status", "medical_conditions",
                  "last_medical_exam_date", "diagnosis_code", "diagnosis_description",
                  "claim_type", "medical_checkups_used", "second_medical_opinion_used",
-                 "underwriting_class"}
+                 "underwriting_class", "procedure", "admission_date", "discharge_date",
+                 "nights"}
     PERSONAL = {"name", "full_name", "date_of_birth", "age", "gender", "marital_status",
                 "national_id", "national_id_type", "email", "mobile",
                 "residential_address", "nationality", "residency", "annual_income",
@@ -498,7 +718,12 @@ def build_data_dictionary(tables: dict[str, pd.DataFrame]) -> pd.DataFrame:
                 "marketing_consent", "sensitive_data_consent", "pics_version",
                 "data_residency_region", "customer_since", "claim_amount",
                 "coverage_amount", "sum_insured", "annual_premium", "monthly_premium",
-                "allocation_pct", "source_zone", "sales_channel_focus"}
+                "allocation_pct", "source_zone", "sales_channel_focus",
+                "sum_insured", "premium_mode", "premium_payment_term_years",
+                "annuity_start_age", "annuity_period", "vhis_policy_id", "vhis_claim_id",
+                "annual_benefit_limit", "deductible", "tax_deductible_premium", "ward_class",
+                "room_class", "billed_amount", "eligible_amount", "paid_amount",
+                "vhis_plan_type"}
 
     def classify(col: str) -> tuple[str, str, int]:
         if col in SENSITIVE:
@@ -560,6 +785,17 @@ def verify(t: dict[str, pd.DataFrame]) -> None:
     assert len(t["claims"]) == 300
     assert t["critical_illness_policies"]["issue_age"].between(1, 70).all()
 
+    q = pols[pols["product_code"] == "QDAP-LIFE"]
+    assert len(q) > 0 and (q["annual_premium"] * q["premium_payment_term_years"] >= 180_000).all(), \
+        "QDAP below the HK$180,000 minimum total premium"
+    assert (q["annuity_start_age"] >= 50).all() and (q["premium_payment_term_years"] >= 5).all()
+    assert not q["policy_id"].isin(t["claims"]["policy_id"]).any(), "claim on an annuity"
+    vh = t["vhis_policies"]
+    hk_ids = set(cust.loc[cust["national_id_type"] == "HKID", "customer_id"])
+    assert vh["customer_id"].isin(hk_ids).all(), "VHIS sold to a non-HKID holder"
+    assert t["vhis_claims"]["vhis_policy_id"].isin(set(vh["vhis_policy_id"])).all(), "VHIS claim FK"
+    assert pols["annual_premium"].gt(0).all()
+
     ben_allocs = t["beneficiaries"].groupby("policy_id")["allocation_pct"].sum()
     assert (ben_allocs == 100).all(), "beneficiary allocations don't sum to 100"
 
@@ -586,6 +822,7 @@ def emit(t: dict[str, pd.DataFrame]) -> None:
         df.to_sql(name, con, index=False)
     con.execute("CREATE INDEX idx_pol_cust ON policies(customer_id)")
     con.execute("CREATE INDEX idx_pol_agent ON policies(agent_id)")
+    con.execute("CREATE INDEX idx_vhis_cust ON vhis_policies(customer_id)")
     con.commit()
     con.close()
     print(f"  nx1.db written")
@@ -599,13 +836,19 @@ def main() -> None:
     customers = build_customers(raw_cust)
     agents = build_agents(raw_sales)
     policies = build_policies(customers, raw_cust, agents)
+    beneficiaries = build_beneficiaries(policies, customers)
+    claims = build_claims(policies)
+    policies, claims = apply_hk_market(policies, customers, claims)
+    vhis_policies, vhis_claims = build_vhis(customers, agents)
     tables = {
         "customers": customers,
         "agents": agents,
         "policies": policies,
-        "beneficiaries": build_beneficiaries(policies, customers),
-        "claims": build_claims(policies),
+        "beneficiaries": beneficiaries,
+        "claims": claims,
         "critical_illness_policies": build_ci_policies(customers, agents),
+        "vhis_policies": vhis_policies,
+        "vhis_claims": vhis_claims,
     }
     tables["data_dictionary"] = build_data_dictionary(tables)
 

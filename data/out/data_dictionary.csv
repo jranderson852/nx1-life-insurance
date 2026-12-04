@@ -43,10 +43,15 @@ policies,customer_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
 policies,agent_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
 policies,product_code,public,n/a,1
 policies,policy_type,public,n/a,1
-policies,coverage_amount,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+policies,product_name,public,n/a,1
+policies,sum_insured,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
 policies,currency,public,n/a,1
 policies,annual_premium,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
 policies,monthly_premium,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+policies,premium_mode,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+policies,premium_payment_term_years,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+policies,annuity_start_age,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+policies,annuity_period,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
 policies,policy_start_date,public,n/a,1
 policies,status,public,n/a,1
 policies,sales_channel,public,n/a,1
@@ -89,3 +94,31 @@ critical_illness_policies,diagnosis_description,sensitive-personal,PDPO DPP1/DPP
 critical_illness_policies,policy_start_date,public,n/a,1
 critical_illness_policies,claim_date,public,n/a,1
 critical_illness_policies,status,public,n/a,1
+vhis_policies,vhis_policy_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_policies,customer_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_policies,agent_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_policies,product_code,public,n/a,1
+vhis_policies,product_name,public,n/a,1
+vhis_policies,vhis_plan_type,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_policies,ward_class,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_policies,annual_benefit_limit,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_policies,deductible,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_policies,currency,public,n/a,1
+vhis_policies,annual_premium,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_policies,tax_deductible_premium,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_policies,sales_channel,public,n/a,1
+vhis_policies,policy_start_date,public,n/a,1
+vhis_policies,status,public,n/a,1
+vhis_claims,vhis_claim_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_claims,vhis_policy_id,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_claims,diagnosis_code,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+vhis_claims,diagnosis_description,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+vhis_claims,procedure,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+vhis_claims,admission_date,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+vhis_claims,discharge_date,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+vhis_claims,nights,sensitive-personal,PDPO DPP1/DPP3/DPP4; GDPR Art.9; SG PDPA; TH PDPA s.26,0
+vhis_claims,room_class,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_claims,billed_amount,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_claims,eligible_amount,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_claims,paid_amount,internal,PDPO DPP4 (security); GDPR Art.5(1)(f),1
+vhis_claims,status,public,n/a,1
